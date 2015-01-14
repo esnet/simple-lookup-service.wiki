@@ -3,8 +3,8 @@
 # sLS Clients
 
 We have clients available in the following languages:
-  1. [Command Line](ClientExamples#Command-Line-Client-examples)
-  1. [Perl](ClientExamples#Perl_Client_examples)
+  1. Command Line
+  1. Perl
   1. Java
 
 # Command Line Client examples
