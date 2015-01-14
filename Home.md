@@ -92,4 +92,4 @@ For more details, please refer to this page
 
 The Simple Lookup Service is simple and easy to use that it can be used directly by command line clients like curl. In addition, we intend to provide client libraries in Perl, Python and Java. Developers can use these client libraries to develop web applications or use with third party software to interact with sLS. 
 
-Details about the clients can be found in the [ClientAPI doc](wiki/ClientAPI).
+Details about the clients can be found in the [ClientAPI doc](ClientAPI).
