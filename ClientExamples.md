@@ -14,10 +14,10 @@ The following examples use curl as the command line client
 ## Registration
 
 **Example 1:**
-curl -v -H "Content-Type: application/json" –X POST -d '{"group-domains”:"es.net","service-locator":[Ping Responder"]("nash-owamp.es.net"],"service-name":["ESnet-nash),"service-type”:"ping","type”:"service"}' http://your-sLS.yourdomain.org:8090/lookup/records
+curl -v -H "Content-Type: application/json" –X POST -d '{"group-domains”:"es.net","service-locator":["nash-owamp.es.net"],"service-name":["ESnet-nash Ping Responder"],"service-type”:"ping","type”:"service"}' http://your-sLS.yourdomain.org:8090/lookup/records
 
 **Example 2:**
-curl -v -H "Content-Type: application/json" –X POST -d '{"type":[http://your-sLS.yourdomain.org:8090/lookup/records
+curl -v -H "Content-Type: application/json" –X POST -d '{"type":["host"],"group-domains":"es.net","host-name":["nash-owamp.es.net"],"host-OS":"Linux"}' http://your-sLS.yourdomain.org:8090/lookup/records
 
 ## Query
 
