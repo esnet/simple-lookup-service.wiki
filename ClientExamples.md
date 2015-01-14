@@ -24,7 +24,7 @@ curl -v -H "Content-Type: application/js" -X GET http://your-sLS.yourdomain.org:
 
 ## Renew
 
-curl -v -H "Content-Type: application/json" -X POST http://your-sLS.yourdomain.org:8090/lookup/\<record-type\>/\<service-id\>
+curl -v -H "Content-Type: application/json" -X POST http://your-sLS.yourdomain.org:8090/lookup/`<`record-type`>`/`<`service-id`>`
 
 ## Delete
 
