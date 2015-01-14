@@ -51,7 +51,7 @@ As described in the "Overview" section, the data is represented as "records". Re
 
 Simple Lookup Service defines a set of records. Since, sLS is designed to be very general, it can therefore register any type of record, including user-defined ones. 
 
-Details about the predefined records and guidelines to define new record types can be found in the [Records document](https://code.google.com/p/simple-lookup-service/wiki/Records).
+Details about the predefined records and guidelines to define new record types can be found in the [Records document](Records).
 
 ## API
 
@@ -68,7 +68,7 @@ curl -v -H "Content-Type: application/json" -X POST -d '{"type":[Ping Responder"
 curl -v -H "Content-Type: application/js" -X GET http://somehost.some.domain:8090/lookup/records/?type=service
 ```
   1. Subscribe - Get new registrations and updates to records on a separate channel.
-To learn more about the API, please refer to [APISpec](http://code.google.com/p/simple-lookup-service/wiki/APISpec)
+To learn more about the API, please refer to [APISpec](APISpec)
 
 
 ## Backend Database
