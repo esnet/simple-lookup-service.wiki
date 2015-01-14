@@ -44,12 +44,10 @@ The record to be registered.
 
 *type*: string, The type of record. Users can use custom values or pick from the well-defined ones. The well-defined ones are "service", "host", "interface" and "person". Users can also define their own record types. For more details, please refer here: 
 
-Example JSON Registration format:
+_Example JSON Registration format_:
 
-```
-{“<key1>”: [“<key2>”: [“<value2.1>”,“<value2.2>”](“<value1>”],),
- “<key3>”: [`}`
-```
+    {“<key1>”: [“<key2>”: [“<value2.1>”,“<value2.2>”](“<value1>”],),“<key3>”: [`}`
+
 
 Note that each key in the list of key/value pair must be unique. 
 
