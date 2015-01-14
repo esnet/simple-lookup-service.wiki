@@ -40,7 +40,7 @@ The request contains the full list of key/value pairs that makes up the registra
 **REQUEST BODY**:
 The record to be registered.
 
-### **__Mandatory keys__**
+### _Mandatory keys_
 
 *type*: string, The type of record. Users can use custom values or pick from the well-defined ones. The well-defined ones are "service", "host", "interface" and "person". Users can also define their own record types. For more details, please refer here: 
 
