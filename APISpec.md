@@ -47,8 +47,7 @@ The record to be registered.
 
 _Example JSON Registration format_:
 
-    {“<key1>”: [“<key2>”: [“<value2.1>”,“<value2.2>”](“<value1>”],),“<key3>”: [`}`
-
+    {“<key1>”: ["value 1"],“<key2>”: [“<value2.1>”,“<value2.2>”]}
 
 *Note that each key in the list of key/value pair must be unique.* 
  
@@ -95,19 +94,19 @@ The Record API consists of:
 *PARAMETERS*: none
 
 *REQUEST*:  application/json
-### =_Mandatory key_=
+*_Mandatory key_*
 
 _privatekey_(future implementation): string, UUID created and provided by the client. privatekey is used by the client when renewing or deleting a service.  
 
-### =_Optional keys_=
+*_Optional keys_*
 
 _ttl_: string, The time interval for which the client wants the registration to be valid. The server may or may not grant the request. Duration is expressed in ISO 8601 format.
 
  JSON format:
-```
-[{“privatekey”: “uuid”},
- {“ttl”: “PT2H6M5S”}](“<value3>”])
-```
+
+    [{“privatekey”: “uuid”},
+    {“ttl”: “PT2H6M5S”}](“<value3>”]]
+
 
 **RETURNS**: application/json
 Service record that was renewed
@@ -115,17 +114,13 @@ Service record that was renewed
 
 **ERROR CODES**: 
 
-200: Renewed
+    200: Renewed
+    400: Bad Request
+    401: Attempt to renew a service registered with a different privatekey than the key/value pair provided in the   request.
+    404: Service does not exist.
+    500: Internal server error.
 
-400: Bad Request
-
-401: Attempt to renew a service registered with a different privatekey than the key/value pair provided in the request.
-
-404: Service does not exist.
-
-500: Internal server error.
-
-----
+***
 
 ### Delete
 
