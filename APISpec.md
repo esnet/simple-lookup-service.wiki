@@ -62,15 +62,10 @@ _state_: the state of the record (registered)
 *ERROR CODES*: 
 
     200: Created
-
     400: Unspecified error/Bad Request
-
     401: Unauthorized(future)
-
     403: Record already exists
-
     415: request is not application/json
-
     500: Internal server error
 
 ***
@@ -330,19 +325,16 @@ Example:
 
 Subscription location/queue details
 
-Example Format: 
-```
+_Example Format_: 
 
-{
-      type: “subscribe”,
-       subscribe-locator: <some-uri>,
-       subscribe-queue: <queueid2>
+    {
+    type: “subscribe”,
+    subscribe-locator: <some-uri>,
+    subscribe-queue: <queueid2>
+    }
 
-}
-```
 
 **ERROR CODES**: 
 
-200: Ok
-
-500: Internal server error.
+    200: Ok
+    500: Internal server error.
