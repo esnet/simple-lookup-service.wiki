@@ -1,0 +1,126 @@
+# sLS Installation Guide
+
+# Introduction
+
+The SimpleLookupService is used by perfSONAR to search for perfSONAR services, hosts and interfaces. It registers records, which are simply lists of key-value pairs describing the network element. These records can then be searched using one or more key-values. 
+
+We provide an rpm and source based install for CentOS. For any other flavor of linux, the installation must be done from source.
+
+
+# Installation
+
+## Download
+
+### RPM
+
+The SimpleLookupService rpm is available in yum repo here: 
+http://software.internet2.edu/rpms/el6/i386/main/RPMS/lookup-service-0.1-4.noarch.rpm
+
+### Source
+
+Checkout source from here:
+svn checkout http://simple-lookup-service.googlecode.com/svn/ simple-lookup-service-read-only
+
+## Dependencies
+
+System Requirements: x86_64+CentOS 6 is recommended. 
+
+Note: 
+  1. The RPM has been tested only on CentOS 6. But, the RPM can be installed on CentOS 5 also.
+  1. x86_64 architecture is highly recommended because of MongoDB's limitation on i686 places. MongoDB on 32 bit architecture can store only up to 2G of data. If this constraint does not affect you, then you may use 32 bit architecture also.
+
+This software requires the following:
+  1. MongoDB
+  1. java-1.6.0-openjdk
+	
+In addition,
+
+If you are using the rpm to install, then you will need
+  1. chkconfig
+	
+If you are installing from source, then you will need
+  1. maven
+
+### MongoDB installation:
+
+Download Mongo DB and install it. It’s official site: http://www.mongodb.org/downloads
+
+If you are using CentOS, RedHat or Fedora, you can use yum to install MongoDB.
+The instructions can be found here: http://docs.mongodb.org/manual/tutorial/install-mongodb-on-redhat-centos-or-fedora-linux/
+
+### = Configuring and Running MongoDB: =
+
+For CentOS, RedHat or Fedora, use the instructions found here: http://docs.mongodb.org/manual/tutorial/install-mongodb-on-redhat-centos-or-fedora-linux/
+
+For other flavors, find the instructions for your distribution here: http://docs.mongodb.org/manual/installation/#installation-guides
+
+If you are modifying the port and url, then make a note of it. You will need it when you configure the Lookup Service.
+
+### Java installation
+
+The Java jdk downloads can be found here: http://www.oracle.com/technetwork/java/javase/downloads/index.html
+
+
+### Installing Lookup Service
+
+### = CentOS =
+
+### = RPM Install ==
+
+Download rpm and use yum to install it. 
+
+### = Source Install ==
+
+After checking out the source, run the following
+  1. cd `<`project`>`/tags/release-0.1/
+  1. mvn install -DskipTests
+  1. Copy the jar file and config files to wherever you wish to install them
+
+# Running Lookup Service
+
+The package will be under /opt/lookup-service. Config file: /etc/lookup-service/lookupservice.yaml.
+Log files can be found under: /var/log/lookup-service 
+
+  1. Configure the host and port options.
+  1. MongoDB config options are configured for the default host and port (127.0.0.1,  27017). If you have configured differently on your host, then modify the DB config options accordingly.
+ 
+## Starting and Stopping the service
+
+### CentOS
+
+  - To start: service lookup-service start
+  - To stop: service lookup-service stop
+  - To restart: service lookup-service restart
+
+### Other flavors of linux
+
+java -jar `<`lookup-service-server-0.1.one-jar.jar`>` -c `<`config-dir`>` -l `<`log-file`>` `>` `<`output-file`>` 2`>`&1 &
+
+## Check if service is running
+
+From a browser, try http://your-sLS.yourdomain.org:8090/lookup/records
+
+## Configuring the Lookup Service
+
+The lookup service uses a yaml based configuration file. The current lookup service supports the following options:
+
+### Lookup Service settings
+
+### =lookupservice.yaml=
+
+  - host - hostname or the ip address of the host where the lookup service is running. Default value: localhost
+  - port - port where lookup service listens for connections. Default value: 8090
+  - (lease) max - in seconds, maximum lease time that can be granted to a record. Default value: 2592000
+  - (lease) min - in seconds, minimum lease time that can be granted to a record. Default value: 7200
+  - (lease) default - in seconds, if no lease time is requested, this is granted. Default value: 1800
+
+### ===Database settings ===
+
+  - DBUrl - the host name where MongoDB is running. Default value: 127.0.0.1
+  - DBPort - the port number where MongoDB is running. Default value: 27017
+  - DBName - name of the database. Default value: LookupService
+  - DBCollName - name of the collection name. Default value: services
+  - username - username for access (future)
+  - password - password for access (future)
+  - pruneInterval - interval at which the stale entries are removed from the database
+  - pruneThreshold -  the duration for which expired records can live in the database before they are renewed or cleaned up
