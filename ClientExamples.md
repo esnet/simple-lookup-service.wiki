@@ -3,8 +3,8 @@
 # sLS Clients
 
 We have clients available in the following languages:
-  1. [Command Line](http://code.google.com/p/simple-lookup-service/wiki/ClientExamples#Command_Line_Client_examples)
-  1. [Perl](http://code.google.com/p/simple-lookup-service/wiki/ClientExamples#Perl_Client_examples)
+  1. [Command Line](ClientExamples#Command_Line_Client_examples)
+  1. [Perl](ClientExamples#Perl_Client_examples)
   1. Java
 
 # Command Line Client examples
