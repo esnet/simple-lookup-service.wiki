@@ -6,7 +6,7 @@ This Lookup Service API is not stable yet and may undergo changes based on revie
 # Introduction
 Simple Lookup Service provides a REST/JSON API to the clients. This allows the API to be easily accessed from nearly any language or by using CLI tools such as curl.
 
-sLS registers records. Details on how to create records can be found here.
+sLS registers records.
 
 The API has been divided into 3 main sections:
   1. Record Management
@@ -40,43 +40,41 @@ The request contains the full list of key/value pairs that makes up the registra
 **REQUEST BODY**:
 The record to be registered.
 
-### _Mandatory keys_
+*_Mandatory keys_*
 
-*type*: string, The type of record. Users can use custom values or pick from the well-defined ones. The well-defined ones are "service", "host", "interface" and "person". Users can also define their own record types. For more details, please refer here: 
+*type*: string, The type of record. Users can use custom values or pick from the well-defined ones. The well-defined ones are "service", "host", "interface" and "person". Users can also define their own record types.
+
 
 _Example JSON Registration format_:
 
     {“<key1>”: [“<key2>”: [“<value2.1>”,“<value2.2>”](“<value1>”],),“<key3>”: [`}`
 
 
-Note that each key in the list of key/value pair must be unique. 
-
-
+*Note that each key in the list of key/value pair must be unique.* 
+ 
 *RETURNS*: application/json
 
-Returns the set of key/values as they have been stored in the LookupService. Additional key/value pairs are added:
+Returns the set of key/values as they have been stored in the LookupService. Additional key/value pairs added by sLS are:
 
 _uri_: URI of the created service
 _expires_: The time that the registration is valid. This is the final value. It may or may not be what the client requested.
 _state_: the state of the record (registered)
 
-
-
 *ERROR CODES*: 
 
-200: Created
+    200: Created
 
-400: Unspecified error/Bad Request
+    400: Unspecified error/Bad Request
 
-401: Unauthorized(future)
+    401: Unauthorized(future)
 
-403: Record already exists
+    403: Record already exists
 
-415: request is not application/json
+    415: request is not application/json
 
-500: Internal server error
+    500: Internal server error
 
-----
+***
 
 ## Record API
 
