@@ -1,4 +1,3 @@
-``# Some client  examples to interact with sLS
 
 # sLS Clients
 
@@ -95,7 +94,7 @@ my ($resCode, $res) = $ls_client->register();
 ## Query
 
 The following queries for an interface record and retrieves the MTU
-`
+```
 use SimpleLookupService::Client::SimpleLS;
 use perfSONAR_PS::Client::LS::PSRecords::PSService;
 use perfSONAR_PS::Client::LS::PSRecords::PSInterface;
@@ -125,7 +124,7 @@ $res = shift @$res;
 my $interface_capacity = $res->getInterfaceCapacity()->[0]("host"],"group-domains":"es.net","host-name":["nash-owamp.es.net"],"host-OS":"Linux"}');
 my $interface_mtu = $res->getInterfaceMTU()->[0];
 print $interface_mtu;
-`
+```
 
 
 
