@@ -14,8 +14,9 @@ The API has been divided into 3 main sections:
   1. Query
   1. Subscribe
 
-----
-----
+
+***
+
 # Record Management
 
 The Record Management API itself has been sub divided into
