@@ -4,7 +4,6 @@
 This Lookup Service API is not stable yet and may undergo changes based on reviewer comments/suggestions.*
 
 # Introduction
-
 Simple Lookup Service provides a REST/JSON API to the clients. This allows the API to be easily accessed from nearly any language or by using CLI tools such as curl.
 
 sLS registers records. Details on how to create records can be found here.
@@ -41,7 +40,7 @@ The request contains the full list of key/value pairs that makes up the registra
 **REQUEST BODY**:
 The record to be registered.
 
-### =*Mandatory keys*=
+### *Mandatory keys*
 
 *type*: string, The type of record. Users can use custom values or pick from the well-defined ones. The well-defined ones are "service", "host", "interface" and "person". Users can also define their own record types. For more details, please refer here: 
 
@@ -144,7 +143,7 @@ Service record that was renewed
 
 **REQUEST**:  application/json
 
-### =*Mandatory keys*=
+### *Mandatory keys*
 
 *privatekey*(future implementation): string, UUID created and provided by the client. privatekey is used by the client when renewing or deleting a service. 
 
