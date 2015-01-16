@@ -20,6 +20,8 @@ So, the client API has 2 main components:
   - Host
   - Records/QueryObjects
 
+![Client Diagram](images/LSClient.png)
+
 ## Host
 
 This component will allow the users to configure the Lookup Service host to talk to. For example, you will be able to configure the hostname, port, wire level connections, etc
