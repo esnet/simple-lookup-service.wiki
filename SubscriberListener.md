@@ -1,4 +1,4 @@
-# Describes the SubscriberListener
+Describes the SubscriberListener
 
 # SubscriberListener
 
