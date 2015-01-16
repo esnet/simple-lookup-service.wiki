@@ -8,10 +8,10 @@ This page describes the InterfaceQuery API
 
 The Interface Query is used to describe a network Listerface. It extends the parent "Query". The constructor and methods exposed are described below:
 
-**Constructor**
+**Constructor**  
 `  InterfaceQuery() `-  -    Call the parent's constructor with the type set to "Interface"  
 
-**Methods**
+**Methods**  
 `  List getInterfaceName() `-    Return Interface name   
 `  void setInterfaceName(List InterfaceName) `-    Set the Interface name. Throw error if it cannot be set (If List is empty or null, etc)   
 `  List getDomains() `-    Returns the list of DNS domains    
