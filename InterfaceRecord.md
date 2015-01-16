@@ -8,10 +8,10 @@ This page describes the InterfaceRecord API
 
 The Interface Record is used to describe a network Interface. It extends the parent "Record". The constructor and methods exposed are described below:
 
-**Constructor**
+**Constructor**  
 `  InterfaceRecord() `-  Call the parent's constructor with the type set to "interface"   
 
-**Methods**
+**Methods**  
 `  String getInterfaceName() `-  Return Interface name   
 `  void setInterfaceName(String InterfaceName) `-  Set the Interface name. Throw error if it cannot be set (If string is empty or null, etc)   
 `  List getDomains() `--  Returns the list of DNS domains    
