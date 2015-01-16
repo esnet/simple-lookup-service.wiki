@@ -1,4 +1,4 @@
-# Design documents and user guide for testing framework
+Design documents and user guide for testing framework
 
 # Introduction
 
