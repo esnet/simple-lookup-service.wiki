@@ -33,9 +33,7 @@ This component will allow the users to configure the Lookup Service host to talk
 Users can use this to create the record or queries. These will typically come with helper functions for easy creation of records (getters, setters, validation, etc)
 
 For more details, refer to  [Records](Records) document.
-
-The diagram is given here for reference:
-http://simple-lookup-service.googlecode.com/svn/wiki/images/RecordHierarchy.png
+![RecordHierarchy](images/RecordHierarchy.png)
 
 **Records API**
   - [Record](Record)
