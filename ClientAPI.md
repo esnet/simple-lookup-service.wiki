@@ -20,8 +20,6 @@ So, the client API has 2 main components:
   - Host
   - Records/QueryObjects
 
-![Client Diagram](images/LSClient.png)
-
 ## Host
 
 This component will allow the users to configure the Lookup Service host to talk to. For example, you will be able to configure the hostname, port, wire level connections, etc
@@ -56,6 +54,8 @@ The QueryObjects are very similar to Records. While the Records represent the re
 
 ## Client
 sLS client defines an interface for each of the allowed operations on the lookup service. The interface will take a host and record or queryobject and perform the operation on lookup service. For example, to register a record, a [RegistrationClient](RegistrationClientAPI) will be used. It will take a host and a record and do a HTTP post to register the record with the lookup service.
+
+![Client Diagram](images/LSClient.png)
 
 The following lists the interfaces are defined for the client.
   1. [RegistrationClient](RegistrationClientAPI)
