@@ -1,4 +1,4 @@
-# This page describes the PersonRecord API
+This page describes the PersonRecord API
 
 # PersonRecord  
 **package** - net.es.lookup.records.directory  
