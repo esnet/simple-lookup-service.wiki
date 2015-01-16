@@ -42,4 +42,4 @@ The Service Query is used to describe a network service. It extends the parent "
 `  void setHost(List host) `-  Set host id Query. Throw error if it cannot be set  
 
 **Overridden methods**  
-` void setRecordType (List types)` Throw an exception to prevent the user from using this method  
+` void setRecordType (List types) `- Throw an exception to prevent the user from using this method  
