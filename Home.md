@@ -16,7 +16,7 @@ The sLS project was started as a replacement for the XML based perfSONAR Lookup 
 Since, sLS was meant to be a replacement for the perfSONAR LS, the requirements for sLS were driven by the needs of the perfSONAR community. As a result, although the requirements themselves are generic enough, some of the numbers in the requirements specification was determined by the needs of the perfSONAR community.
 
 The requirements can be summarized as follows:
-  - Scalability - The lookup service should support be able to support at least 10,000 service records without significant performance degradation. The maximum limit is 100,000
+  - Scalability - The lookup service should support be able to support at least 10,000 service records without significant performance degradation. The maximum limit is 100,000.
   - Query Time - The average time to respond to a query should be 1 second. The maximum time bound on the lookup service should be 5 seconds.
   - Registration Time - The maximum time that it should take a service to be registered and become globally visible is 1 hour.
   - Availability - The LS can be deployed in a manner which will provide 99.9% uptime.
@@ -73,7 +73,6 @@ For more details, please refer to [this page](DesignDocuments)
 
 
 # Clients
-
 The Simple Lookup Service is simple and easy to use that it can be used directly by command line clients like curl. In addition, we intend to provide client libraries in Perl, Python and Java. Developers can use these client libraries to develop web applications or use with third party software to interact with sLS. 
 
 Details about the clients can be found in the [ClientAPI doc](ClientAPI).
