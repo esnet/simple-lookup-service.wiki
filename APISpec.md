@@ -76,15 +76,15 @@ The Record API consists of:
 
 ### Renew
 
-*DESCRIPTION*:  Renew an existing service
+**DESCRIPTION**:  Renew an existing service
 
-*URL*: lookup/`<`record-id`>`
+**URL**: lookup/`<`record-id`>`
 
-*OPERATION*: POST
+**OPERATION**: POST
 
-*PARAMETERS*: none
+**PARAMETERS**: none
 
-*REQUEST*:  application/json
+**REQUEST**:  application/json
 *_Mandatory key_*
 
 _privatekey_(future implementation): string, UUID created and provided by the client. privatekey is used by the client when renewing or deleting a service.  
@@ -122,7 +122,7 @@ Service record that was renewed
 
 **REQUEST**:  application/json
 
-### *Mandatory keys*
+*_Mandatory keys_*
 
 *privatekey*(future implementation): string, UUID created and provided by the client. privatekey is used by the client when renewing or deleting a service. 
 
