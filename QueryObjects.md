@@ -1,8 +1,7 @@
-# This document describes the QueryObjects used by the sLS clients
+This document describes the QueryObjects used by the sLS clients
 
 # Introduction
-
-QueryObjects are very similar to Records but are used for constructing queries to the lookup service. To learn more about Records, please refer to [Records document](https://code.google.com/p/simple-lookup-service/wiki/Records)
+QueryObjects are very similar to Records but are used for constructing queries to the lookup service. To learn more about Records, please refer to [Records document](Records)
 
 The QueryObjects follow a similar hierarchy. The base class is called "Query". Every type of Record will have a corresponding Query. 
 

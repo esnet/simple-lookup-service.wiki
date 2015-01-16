@@ -13,47 +13,44 @@ The following examples use curl as the command line client
 ## Registration
 
 **Example 1:**
+```
 curl -v -H "Content-Type: application/json" –X POST -d '{"group-domains”:"es.net","service-locator":["nash-owamp.es.net"],"service-name":["ESnet-nash Ping Responder"],"service-type”:"ping","type”:"service"}' http://your-sLS.yourdomain.org:8090/lookup/records
+```
 
 **Example 2:**
-curl -v -H "Content-Type: application/json" –X POST -d '{"type":["host"],"group-domains":"es.net","host-name":["nash-owamp.es.net"],"host-OS":"Linux"}' http://your-sLS.yourdomain.org:8090/lookup/records
+```
+curl -v -H "Content-Type: application/json" –X POST -d '{"type":["host"],"group-domains":"es.net","host-name":  ["nash-owamp.es.net"],"host-OS":"Linux"}' http://your-sLS.yourdomain.org:8090/lookup/records
+```
 
 ## Query
-
-curl -v -H "Content-Type: application/js" -X GET http://your-sLS.yourdomain.org:8090/lookup/records/?group-domains=es.net\&service-type=ping\&type=service\&operator=any
-
-## Renew
-
-curl -v -H "Content-Type: application/json" -X POST http://your-sLS.yourdomain.org:8090/lookup/\<record-type\>/\<record-id\>
-
-## Delete
-
-curl -v -H "Content-Type: application/json" -X DELETE http://your-sLS.yourdomain.org:8090/lookup/`<`record-type`>`/`<`service-id`>`
-
-## Access Record
-
-curl -v -H "Content-Type: application/json" -X GET http://your-sLS.yourdomain.org:8090/lookup/`<`record-type`>`/`<`service-id`>`
-
-## Access key-value pair in Record
-
-curl -v -H -X GET http://your-sLS.yourdomain.org:8090/lookup/`<`record-type`>`/`<`service-id`>`/service-domain
+    curl -v -H "Content-Type: application/js" -X GET http://your-sLS.yourdomain.org:8090/lookup/records/?group-domains=es.net\&service-type=ping\&type=service\&operator=any
 
 For example, get info for a particular host:
 
-curl -v -H -X GET http://antg.es.net:8090/lookup/records?type=host&host-name=bost-pt1.es.net
+    curl -v -H -X GET http://ps-west.es.net:8090/lookup/records?type=host&host-name=bost-pt1.es.net
+
+## Renew
+    curl -v -H "Content-Type: application/json" -X POST http://your-sLS.yourdomain.org:8090/lookup/\<record-type\>/\<record-id\>
+
+## Delete
+    curl -v -H "Content-Type: application/json" -X DELETE http://your-sLS.yourdomain.org:8090/lookup/`<`record-type`>`/`<`service-id`>`
+
+## Access Record
+    curl -v -H "Content-Type: application/json" -X GET http://your-sLS.yourdomain.org:8090/lookup/`<`record-type`>`/`<`service-id`>`
+
+## Access key-value pair in Record
+    curl -v -H -X GET http://your-sLS.yourdomain.org:8090/lookup/`<`record-type`>`/`<`service-id`>`/service-domain
  
 ### Get Service
-
-curl -v -H "Content-Type: application/json" -X GET http://your-sLS.yourdomain.org:8090/lookup/service/<service-id`>`
- 
+    curl -v -H "Content-Type: application/json" -X GET http://your-sLS.yourdomain.org:8090/lookup/service/<service-id`>`
 
 # Perl Client examples
-
 The Perl Client can be found here:
 https://code.google.com/p/perfsonar-ps/source/browse/#git%2FShared%2Flib%2FSimpleLookupService
-## Registration
 
+## Registration
 Registering a service record to the sLS
+
 ```
 #!/usr/bin/perl
 
@@ -125,6 +122,3 @@ my $interface_capacity = $res->getInterfaceCapacity()->[0]("host"],"group-domain
 my $interface_mtu = $res->getInterfaceMTU()->[0];
 print $interface_mtu;
 ```
-
-
-

@@ -1,3 +1,5 @@
+This page gives an overview of the API
+
 # API specifications
 
 *NOTE: 
@@ -13,15 +15,12 @@ The API has been divided into 3 main sections:
   1. Query
   1. Subscribe
 
-
 ***
 
 # Record Management
-
 The Record Management API itself has been sub divided into
   - Registration API - to register records
   - Record Management API - to access, renew or delete a record
-
 
 ## Registration API
 
@@ -36,7 +35,6 @@ The Record Management API itself has been sub divided into
 **REQUEST**:  application/json
 The request contains the full list of key/value pairs that makes up the registration. While any key may be used, some key are defined:
 
-
 **REQUEST BODY**:
 The record to be registered.
 
@@ -44,15 +42,13 @@ The record to be registered.
 
 *type*: string, The type of record. Users can use custom values or pick from the well-defined ones. The well-defined ones are "service", "host", "interface" and "person". Users can also define their own record types.
 
-
 _Example JSON Registration format_:
 
     {“<key1>”: ["value 1"],“<key2>”: [“<value2.1>”,“<value2.2>”]}
 
 *Note that each key in the list of key/value pair must be unique.* 
  
-*RETURNS*: application/json
-
+**RETURNS**: application/json
 Returns the set of key/values as they have been stored in the LookupService. Additional key/value pairs added by sLS are:
 
 _uri_: URI of the created service
@@ -80,15 +76,15 @@ The Record API consists of:
 
 ### Renew
 
-*DESCRIPTION*:  Renew an existing service
+**DESCRIPTION**:  Renew an existing service
 
-*URL*: lookup/`<`record-id`>`
+**URL**: lookup/`<`record-id`>`
 
-*OPERATION*: POST
+**OPERATION**: POST
 
-*PARAMETERS*: none
+**PARAMETERS**: none
 
-*REQUEST*:  application/json
+**REQUEST**:  application/json
 *_Mandatory key_*
 
 _privatekey_(future implementation): string, UUID created and provided by the client. privatekey is used by the client when renewing or deleting a service.  
@@ -97,21 +93,18 @@ _privatekey_(future implementation): string, UUID created and provided by the cl
 
 _ttl_: string, The time interval for which the client wants the registration to be valid. The server may or may not grant the request. Duration is expressed in ISO 8601 format.
 
- JSON format:
-
+ _JSON format_:
     [{“privatekey”: “uuid”},
     {“ttl”: “PT2H6M5S”}](“<value3>”]]
 
-
 **RETURNS**: application/json
 Service record that was renewed
-
 
 **ERROR CODES**: 
 
     200: Renewed
     400: Bad Request
-    401: Attempt to renew a service registered with a different privatekey than the key/value pair provided in the   request.
+    401: Attempt to renew a service registered with a different privatekey than the key/value pair provided in the   request. (_not yet implemented_)
     404: Service does not exist.
     500: Internal server error.
 
@@ -129,7 +122,7 @@ Service record that was renewed
 
 **REQUEST**:  application/json
 
-### *Mandatory keys*
+*_Mandatory keys_*
 
 *privatekey*(future implementation): string, UUID created and provided by the client. privatekey is used by the client when renewing or deleting a service. 
 
@@ -137,21 +130,14 @@ Service record that was renewed
 
 Service record that was deleted
 
-
-
 **ERROR CODES**: 
+    200: Deleted
+    400: Unspecified error/Bad Request
+    401: Attempt to delete a service registered with a different privatekey than the key/value pair provided in the request.
+    404: Service not found.
+    500: Internal server error.
 
-200: Deleted
-
-400: Unspecified error/Bad Request
-
-401: Attempt to delete a service registered with a different privatekey than the key/value pair provided in the request.
-
-404: Service not found.
-
-500: Internal server error.
-
-----
+***
 
 ### Access
 
@@ -166,21 +152,15 @@ Service record that was deleted
 **REQUEST**:  none
 
 **RETURNS**: application/json
-
 Returns key/value pairs that are associated with the record
 
-
 **ERROR CODES**: 
+    200: Ok
+    400: Unspecified error/Bad Request
+    404: record does not exist
+    500: Internal server error.
 
-200: Ok
-
-400: Unspecified error/Bad Request
-
-404: record does not exist
-
-500: Internal server error.
-
-----
+***
 
 ### Access a key/value
 
@@ -195,22 +175,15 @@ Returns key/value pairs that are associated with the record
 **REQUEST**:  none
 
 **RETURNS**: application/json
-
 Returns key/value pair that is associated with the record and the specified key.
 
-
 **ERROR CODES**: 
+   200: OK
+   400: Unspecified error/Bad Request
+   404: key or record does not exist
+   500: Internal server error.
 
-200: Ok
-
-400: Unspecified error/Bad Request
-
-404: key or record does not exist
-
-500: Internal server error.
-
-----
-----
+***
 
 # Query
 
@@ -236,12 +209,11 @@ All key-value pairs are considered to be unique. If there is more than one value
 Example: /lookup/services?key1=value1&key2=value2&operator=ANY
 
 **RETURNS**: application/json
-
 list of service records with one or more keys. 
 
 *next*: (future implementation) contains the url for the next batch of results. This is used only when the result set is broken into small batches. If this parameter is not specified, it is assumed that there are no more result sets to be retrieved.
 
-Example Format: 
+_Example Format_: 
 ```
 {result: [
              {   key1: “<value1>”,
@@ -260,15 +232,10 @@ next: “<some-url>”
 }
 ```
 
-
 **ERROR CODES**: 
-
-200: Ok
-
-400: Bad Request
-
-500: Internal server error.
-
+    200: Ok
+    400: Bad Request
+    500: Internal server error.
 
 ### Support for metacharacter
 
@@ -283,11 +250,9 @@ http://`<`somehost`>`/lookup/services/?key1=`*`abc
 
 Currently, we support only suffix matching and do not allow other substring searches. Prefix support will be added soon
 
-----
-----
+***
 
 # Subscribe
-
 The subscribe agent API is used to subscribe to a particular query. The API consists of a POST request. The query is expressed as a set of key-value pairs and is sent in the request body. The server processes the request and creates/retrieves queue(s) for the request and returns the details of the queue(s). The client can then listen  to the queue(s) on a separate channel for updates. 
 
 This is an optional API which the LS implementation may or may not choose to provide.
@@ -322,7 +287,6 @@ Example:
 ```
 
 **RETURNS**: application/json
-
 Subscription location/queue details
 
 _Example Format_: 
@@ -333,8 +297,6 @@ _Example Format_:
     subscribe-queue: <queueid2>
     }
 
-
 **ERROR CODES**: 
-
     200: Ok
     500: Internal server error.
