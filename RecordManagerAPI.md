@@ -1,4 +1,4 @@
-# This page describes RecordManager API  
+This page describes RecordManager API  
 
 # RecordManager  
 
