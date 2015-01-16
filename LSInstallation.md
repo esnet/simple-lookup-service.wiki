@@ -18,8 +18,8 @@ http://software.internet2.edu/rpms/el6/i386/main/RPMS/lookup-service-0.1-4.noarc
 
 ### Source
 
-Checkout source from here:
-svn checkout http://simple-lookup-service.googlecode.com/svn/ simple-lookup-service-read-only
+Checkout source:
+git clone git@github.com:esnet/simple-lookup-service.git
 
 ## Dependencies
 
@@ -48,7 +48,7 @@ Download Mongo DB and install it. It’s official site: http://www.mongodb.org/d
 If you are using CentOS, RedHat or Fedora, you can use yum to install MongoDB.
 The instructions can be found here: http://docs.mongodb.org/manual/tutorial/install-mongodb-on-redhat-centos-or-fedora-linux/
 
-### = Configuring and Running MongoDB: =
+#### Configuring and Running MongoDB:
 
 For CentOS, RedHat or Fedora, use the instructions found here: http://docs.mongodb.org/manual/tutorial/install-mongodb-on-redhat-centos-or-fedora-linux/
 
@@ -57,19 +57,16 @@ For other flavors, find the instructions for your distribution here: http://docs
 If you are modifying the port and url, then make a note of it. You will need it when you configure the Lookup Service.
 
 ### Java installation
-
 The Java jdk downloads can be found here: http://www.oracle.com/technetwork/java/javase/downloads/index.html
-
 
 ### Installing Lookup Service
 
-### = CentOS =
+#### CentOS
 
-### = RPM Install ==
-
+**RPM Install**  
 Download rpm and use yum to install it. 
 
-### = Source Install ==
+**Source Install**  
 
 After checking out the source, run the following
   1. cd `<`project`>`/tags/release-0.1/
@@ -87,34 +84,27 @@ Log files can be found under: /var/log/lookup-service
 ## Starting and Stopping the service
 
 ### CentOS
-
   - To start: service lookup-service start
   - To stop: service lookup-service stop
   - To restart: service lookup-service restart
 
 ### Other flavors of linux
-
-java -jar `<`lookup-service-server-0.1.one-jar.jar`>` -c `<`config-dir`>` -l `<`log-file`>` `>` `<`output-file`>` 2`>`&1 &
+    java -jar `<`lookup-service-server-0.1.one-jar.jar`>` -c `<`config-dir`>` -l `<`log-file`>` `>` `<`output-file`>` 2`>`&1 &
 
 ## Check if service is running
-
 From a browser, try http://your-sLS.yourdomain.org:8090/lookup/records
 
 ## Configuring the Lookup Service
-
-The lookup service uses a yaml based configuration file. The current lookup service supports the following options:
+The lookup service uses a yaml based configuration file(`lookupservice.yaml`). The current lookup service supports the following options:
 
 ### Lookup Service settings
-
-### =lookupservice.yaml=
-
   - host - hostname or the ip address of the host where the lookup service is running. Default value: localhost
   - port - port where lookup service listens for connections. Default value: 8090
   - (lease) max - in seconds, maximum lease time that can be granted to a record. Default value: 2592000
   - (lease) min - in seconds, minimum lease time that can be granted to a record. Default value: 7200
   - (lease) default - in seconds, if no lease time is requested, this is granted. Default value: 1800
 
-### ===Database settings ===
+### Database settings
 
   - DBUrl - the host name where MongoDB is running. Default value: 127.0.0.1
   - DBPort - the port number where MongoDB is running. Default value: 27017
