@@ -41,7 +41,7 @@ The lookup service allows the following types of values:
   - [- used to express list
   - “” - used to express string
 
-### =Special operator keys=
+### Special operator keys
 
 These keys are specific to the Query and the Subscribe API. 
 
@@ -84,23 +84,22 @@ The following keys are common for all records that are registered with sLS.
 The "service" record may be used to describe network services and is available in the "network" package. The following keys are defined for "service" record.
 
 <table>
-  <tr><td>**Key**</td><td>**Explanation**</td></tr>
+ <tr><td>**Key**</td><td>**Explanation**</td></tr>
+<tr><td> service-name </td><td> Name of the service instance </td></tr> 
+<tr><td> service-type </td><td> Type of service (bwctl, ping, owamp), etc </td></tr>
+<tr><td> service-version </td><td> service version </td></tr>
+<tr><td> service-locator </td><td> URI of the service </td></tr>
+<tr><td> group-domains </td><td> DNS domain name (Eg: es.net) </td></tr>
+<tr><td> location-sitename </td><td> sitename </td></tr>
+<tr><td> location-city </td><td> city (location information). </td></tr>
+<tr><td> location-region </td><td> This value will be interpreted based on the value of “country” key and “region” key state/province/region where the host is located. (location information). </td></tr>
+<tr><td> location-country </td><td> This value will be interpreted based on the value of “country” key. country (ISO 3166 country code - 2 digit). Eg: US for United States, UK for United Kingdom, etc </td></tr>
+<tr><td> location-code </td><td> zipcode or postal code. This value will be interpreted based on the value of “country” key.</td></tr>
+<tr><td> location-latitude </td><td> latitude. Value is between +90 to -90 </td></tr>
+<tr><td> location-longitude </td><td> longitude. Value is between +180 to -180 </td></tr>
+<tr><td> service-administrators </td><td> URI of contact record. If the client uses this field, then it must register a contact record before registering the service.</td></tr>
+<tr><td> service-host </td><td> URI of the host on which this service runs </td></tr>
 </table>
-|| service-name || Name of the service instance || 
-|| service-type || Type of service (bwctl, ping, owamp), etc ||
-|| service-version || service version ||
-|| service-locator || URI of the service ||
-|| group-domains || DNS domain name (Eg: es.net) ||
-|| location-sitename || sitename ||
-|| location-city || city (location information). ||
-|| location-region || This value will be interpreted based on the value of “country” key and “region” key state/province/region where the host is located. (location information). ||
-|| location-country || This value will be interpreted based on the value of “country” key. country (ISO 3166 country code - 2 digit). Eg: US for United States, UK for United Kingdom, etc ||
-|| location-code || zipcode or postal code. This value will be interpreted based on the value of “country” key.||
-|| location-latitude || latitude. Value is between +90 to -90 ||
-|| location-longitude || longitude. Value is between +180 to -180 ||
-|| service-administrators || URI of contact record. If the client uses this field, then it must register a contact record before registering the service. ||
-|| service-host || URI of the host on which this service runs ||
-
 
 ## Keys defined for "interface" Record
 
@@ -121,30 +120,30 @@ The "interface" record may be used to describe a network interface. This record 
 
 The "host" record may be used to describe a computer host. It is available in the "network" package.
 
-|| **Keys** || **Explanation** || 
-|| host-name || Name of the host || 
-|| host-hardware-memory || physical memory in bytes || 
-|| host-hardware-processorspeed || speed of CPU (Hz) || 
-|| host-hardware-processorcount || Number of processors || 
-|| host-hardware-processorcore || Number of cores || 
-|| host-os-name || OS Name || 
-|| host-os-version || OS version || 
-|| host-os-kernel || OS kernel || 
-|| host-net-tcp-congestionalgorithm || tcp congestion control algorithm || 
-|| host-net-tcp-maxbuffer-send || tcp maximum buffer size (bytes) used for sending (net.core.wmem_max) || 
-|| host-net-tcp-maxbuffer-recv ||tcp maximum buffer size (bytes) used for receiving(net.core.rmem_max) || 
-|| host-net-tcp-autotunemaxbuffer-send ||tcp autotune max buffer size (bytes) used for sending. (net.ipv4.tcp_wmem) || 
-|| host-net-tcp-autotunemaxbuffer-recv || tcp autotune max buffer size (bytes) used for receiving. (net.ipv4.tcp_rmem) || 
-|| host-net-tcp-maxbacklog || tcp maximum backlog (net.core.netdev_max_backlog) || 
-|| host-net-interfaces || list of interface ids || 
-|| group-domains || DNS domain name (Eg: es.net) || 
-|| location-sitename || sitename || 
-|| location-region || state/province/region where the host is located. (location information).This value will be interpreted based on the value of “country” key. || 
-|| location-country || country (ISO 3166 country code). Eg: US for United States, UK for United Kingdom, etc || 
-|| location-code || zipcode or postal code. This value will be interpreted based on the value of “country” key. || 
-|| location-latitude || latitude.  Value is between +90 to -90 || 
-|| location-longitude || longitude. Value is between +180 to -180 || 
-|| host-administrators || URI of contact record. If the client uses this field, then it must register a contact record before registering the host. || 
+<tr><td> **Keys** </td><td> **Explanation** </td></tr> 
+<tr><td> host-name </td><td> Name of the host </td></tr> 
+<tr><td> host-hardware-memory </td><td> physical memory in bytes </td></tr> 
+<tr><td> host-hardware-processorspeed </td><td> speed of CPU (Hz) </td></tr>
+<tr><td> host-hardware-processorcount </td><td> Number of processors </td></tr>
+<tr><td> host-hardware-processorcore </td><td> Number of cores </td></tr>
+<tr><td> host-os-name </td><td> OS Name </td></tr> 
+<tr><td> host-os-version </td><td> OS version </td></tr>
+<tr><td> host-os-kernel </td><td> OS kernel </td></tr> 
+<tr><td> host-net-tcp-congestionalgorithm </td><td> tcp congestion control algorithm </td></tr> 
+<tr><td> host-net-tcp-maxbuffer-send </td><td> tcp maximum buffer size (bytes) used for sending (net.core.wmem_max) </td></tr> 
+<tr><td> host-net-tcp-maxbuffer-recv </td><td>tcp maximum buffer size (bytes) used for receiving(net.core.rmem_max) </td></tr> 
+<tr><td> host-net-tcp-autotunemaxbuffer-send </td><td>tcp autotune max buffer size (bytes) used for sending. (net.ipv4.tcp_wmem) </td></tr> 
+<tr><td> host-net-tcp-autotunemaxbuffer-recv </td><td> tcp autotune max buffer size (bytes) used for receiving. (net.ipv4.tcp_rmem) </td></tr>
+<tr><td> host-net-tcp-maxbacklog </td><td> tcp maximum backlog (net.core.netdev_max_backlog) </td></tr>
+<tr><td> host-net-interfaces </td><td> list of interface ids </td></tr>
+<tr><td> group-domains </td><td> DNS domain name (Eg: es.net) </td></tr>
+<tr><td> location-sitename </td><td> sitename </td></tr> 
+<tr><td> location-region </td><td> state/province/region where the host is located. (location information).This value will be interpreted based on the value of “country” key. </td></tr>
+<tr><td> location-country </td><td> country (ISO 3166 country code). Eg: US for United States, UK for United Kingdom, etc </td></tr>
+<tr><td> location-code </td><td> zipcode or postal code. This value will be interpreted based on the value of “country” key. </td></tr>
+<tr><td> location-latitude </td><td> latitude.  Value is between +90 to -90 </td></tr>
+<tr><td> location-longitude </td><td> longitude. Value is between +180 to -180 </td></tr>
+<tr><td> host-administrators </td><td> URI of contact record. If the client uses this field, then it must register a contact record before registering the host. </td></tr>
 
 
 ## Keys for "person" Record
@@ -154,17 +153,17 @@ The person record may be used to register contact information of users, administ
 <table>
   <tr><td>**Keys**</td><td>Explanation</td></tr>
 </table>
-|| person-name || Name of the person || 
-|| person-emails || Email address(es) || 
-|| person-phonenumbers || phone number(s) || 
-|| person-organization || organization to which the person belongs || 
-|| location-sitename || sitename || 
-|| location-city || city (location information)This value will be interpreted based on the value of “country” key and “region” key || 
-|| location-region || state/province/region where the host is located. (location information).This value will be interpreted based on the value of “country” key. || 
-|| location-country || country (ISO 3166 country code - 2 digit).Eg: US for United States, UK for United Kingdom, etc || 
-|| location-code || zipcode or postal code.This value will be interpreted based on the value of “country” key. || 
-|| location-latitude || latitude. Value is between +90 to -90 || 
-|| location-longitude || longitude.Value is between +180 to -180 || 
+<tr><td> person-name </td><td> Name of the person </td></tr>
+<tr><td> person-emails </td><td> Email address(es) </td></tr>
+<tr><td> person-phonenumbers </td><td> phone number(s) </td></tr>
+<tr><td> person-organization </td><td> organization to which the person belongs </td></tr>
+<tr><td> location-sitename </td><td> sitename</td></tr>
+<tr><td> location-city </td><td> city (location information)This value will be interpreted based on the value of “country” key and “region” key</td></tr>
+<tr><td> location-region </td><td> state/province/region where the host is located. (location information).This value will be interpreted based on the value of “country” key. </td></tr>
+<tr><td> location-country </td><td> country (ISO 3166 country code - 2 digit).Eg: US for United States, UK for United Kingdom, etc </td></tr>
+<tr><td> location-code </td><td> zipcode or postal code.This value will be interpreted based on the value of “country” key. </td></tr> 
+<tr><td> location-latitude </td><td> latitude. Value is between +90 to -90 </td></tr>
+<tr><td> location-longitude </td><td> longitude.Value is between +180 to -180 </td></tr> 
 
 ## Keys defined for "subscribe" Record
 
