@@ -5,5 +5,4 @@ QueryObjects are very similar to Records but are used for constructing queries t
 
 The QueryObjects follow a similar hierarchy. The base class is called "Query". Every type of Record will have a corresponding Query. 
 
-The following diagram shows the hierarchy.
-http://simple-lookup-service.googlecode.com/svn/wiki/images/QueryHierarchy.png
+![Query Hierarchy](images/QueryHierarchy.png)
