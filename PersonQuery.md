@@ -4,7 +4,7 @@ This page describes the PersonQuery API
 
 **package** - net.es.lookup.queries.directory
 
-**extends** [Query](Query)
+**extends** [Query](Query)  
 The Person Query is used to describe a network Person. It extends the parent "Query". The constructor and methods exposed are described below:
 
 **Constructor**  
