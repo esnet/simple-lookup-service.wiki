@@ -2,9 +2,9 @@ This page describes the ServiceRecord API
 
 # ServiceRecord  
 
-### ***package*** - net.es.lookup.records.network  
+**package** - net.es.lookup.records.network  
 
-### *extends* [Record](Record)  
+**extends** [Record](Record)  
 
 The Service Record is used to describe a network service. It extends the parent "Record". The constructor and methods exposed are described below:  
 
