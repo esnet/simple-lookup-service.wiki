@@ -19,12 +19,11 @@ The network directory contains:
   - Host
   - Interface
 
-The  directory package contains:
+The directory package contains:
 
   - Person
 
-The following figure represents the hierarchy of the records: 
-http://simple-lookup-service.googlecode.com/svn/wiki/images/RecordHierarchy.png
+![RecordHierarchy](images/RecordHierarchy.png)
 
 ## Keys
 
