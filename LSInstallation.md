@@ -50,9 +50,9 @@ The instructions can be found here: http://docs.mongodb.org/manual/tutorial/inst
 
 #### Configuring and Running MongoDB:
 
-For CentOS, RedHat or Fedora, use the instructions found here: http://docs.mongodb.org/manual/tutorial/install-mongodb-on-redhat-centos-or-fedora-linux/
+For CentOS, RedHat or Fedora, use the instructions found here: http://docs.mongodb.org/manual/tutorial/install-mongodb-on-redhat-centos-or-fedora-linux/  
 
-For other flavors, find the instructions for your distribution here: http://docs.mongodb.org/manual/installation/#installation-guides
+For other flavors, find the instructions for your distribution here:   http://docs.mongodb.org/manual/installation/#installation-guides
 
 If you are modifying the port and url, then make a note of it. You will need it when you configure the Lookup Service.
 
