@@ -120,6 +120,7 @@ The "interface" record may be used to describe a network interface. This record 
 
 The "host" record may be used to describe a computer host. It is available in the "network" package.
 
+<table>
 <tr><td> **Keys** </td><td> **Explanation** </td></tr> 
 <tr><td> host-name </td><td> Name of the host </td></tr> 
 <tr><td> host-hardware-memory </td><td> physical memory in bytes </td></tr> 
@@ -144,15 +145,14 @@ The "host" record may be used to describe a computer host. It is available in th
 <tr><td> location-latitude </td><td> latitude.  Value is between +90 to -90 </td></tr>
 <tr><td> location-longitude </td><td> longitude. Value is between +180 to -180 </td></tr>
 <tr><td> host-administrators </td><td> URI of contact record. If the client uses this field, then it must register a contact record before registering the host. </td></tr>
-
+</table>
 
 ## Keys for "person" Record
 
 The person record may be used to register contact information of users, administrators, etc. It is available as part of the "Directory" package"
 
 <table>
-  <tr><td>**Keys**</td><td>Explanation</td></tr>
-</table>
+<tr><td>**Keys**</td><td>Explanation</td></tr>
 <tr><td> person-name </td><td> Name of the person </td></tr>
 <tr><td> person-emails </td><td> Email address(es) </td></tr>
 <tr><td> person-phonenumbers </td><td> phone number(s) </td></tr>
@@ -164,7 +164,7 @@ The person record may be used to register contact information of users, administ
 <tr><td> location-code </td><td> zipcode or postal code.This value will be interpreted based on the value of “country” key. </td></tr> 
 <tr><td> location-latitude </td><td> latitude. Value is between +90 to -90 </td></tr>
 <tr><td> location-longitude </td><td> longitude.Value is between +180 to -180 </td></tr> 
-
+</table>
 ## Keys defined for "subscribe" Record
 
 The subscribe record is used by the Subscribe API and is available as part of the "PubSub" package. The keys defined for the "subscribe" record are as follows:
