@@ -11,7 +11,7 @@ The aim of this document is to specify a common client API for all the languages
 The following is a curl based example for a registration request:
 
 ```
-curl -v -H "Content-Type: application/json" –X POST -d '{"type”:[ "service"],"domains”:[ "ESnet"],"service-locator":[Ping Responder"]("nash-owamp.es.net"],"service-name":["ESnet-nash),"service-type”:[ "ping"]}' http://somehost:8090/lookup/records 
+curl -v -H "Content-Type: application/json" –X POST -d '{"type”:[ "service"],"domains”:[ "ESnet"],"service-locator":["locator-url"],"service-name":["ESnet-nash"],"service-type”:[ "ping"]}' http://somehost:8090/lookup/records 
 ```
 
 If we look at the above example, we see that, we have the data section that specifies the record to be registered and then, there is the actual connection itself(hostname, port, type of connection, etc). At the bare minimum, we need to configure these to send data to lookup service. Same is the case with other operations on the lookup service.
