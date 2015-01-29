@@ -66,8 +66,6 @@ The sLS data is represented as simple key-value pairs and the API is in JSON. Ou
 The Simple Lookup Service(sLS) node is the basic building block of sLS architecture. As shown in figure 1. the sLS node consists of API and the database. Depending on the architecture, this sLS node may be configured as one of the following:
   - core/source node - this node is the source of truth. This is where clients will register/edit records. The sLS architecture will contain *one* or more nodes of this type.
   - cache node - As the name suggests, this node will cache data from core/source node and helps in optimizing query performance. This node does not accept registrations or edits to the records.The sLS architecture may contain *zero* or more nodes of this type.
-  - archive node - This node keeps track of all the records in the lookup service (including deleted and expired ones).
-  - back-up node - For a reliable and highly available service, each of the core node should have a back-up node. When the core node goes down, the back-up node will become the source node.
 
 For more details, please refer to [this page](DesignDocuments)
 
