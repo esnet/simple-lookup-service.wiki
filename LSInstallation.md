@@ -103,6 +103,8 @@ The lookup service uses a yaml based configuration file(`lookupservice.yaml`). T
   - (lease) max - in seconds, maximum lease time that can be granted to a record. Default value: 2592000
   - (lease) min - in seconds, minimum lease time that can be granted to a record. Default value: 7200
   - (lease) default - in seconds, if no lease time is requested, this is granted. Default value: 1800
+  - coreservice - on/off, on if you want this node to be core sLS node(not cache)
+  - cacheservice - on/off, on if you want this node to be a cache
 
 ### Database settings
 
@@ -114,3 +116,26 @@ The lookup service uses a yaml based configuration file(`lookupservice.yaml`). T
   - password - password for access (future)
   - pruneInterval - interval at which the stale entries are removed from the database
   - pruneThreshold -  the duration for which expired records can live in the database before they are renewed or cleaned up
+
+## queueservice.yaml
+### queue settings
+  - queueservice - on/off, on if you want the node to act as publisher
+  - host -  the message exchange point(s)
+  - port - message exchange point port (default: 61616)
+  - protocol - protocol to communicate to message exchange point. Set it to 'tcp'
+  - batch_size - number of records to be sent in push operation to message exchange point(Default: 500)
+  - push_interval - the interval at which push operation needs to be done.
+
+### Messages
+    persistent - true/false, false if you do not want message exchange point to store messages
+    ttl - ttl of the messages sent to message exchange point. (default: 3600)
+
+
+## Cache settings - subscriber.yaml
+
+For each cache, set the following:
+  - name - name of the cache
+  - type - replication/archive. replication performs DBCleanup. archive does not
+  - publishers - list of publishers
+      - locator - publisher locator
+      - queries - key-value filter for data. Only single key-value pair can be used. (Eg: type: "service")Use "*" if you want all.
