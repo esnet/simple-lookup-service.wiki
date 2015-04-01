@@ -14,7 +14,7 @@ We provide an rpm and source based install for CentOS. For any other flavor of l
 ### RPM
 
 The SimpleLookupService rpm is available in yum repo here: 
-http://software.internet2.edu/rpms/el6/i386/main/RPMS/lookup-service-0.1-4.noarch.rpm
+http://software.internet2.edu/rpms/el6/i386/main/RPMS/lookup-service-2.0-2.noarch.rpm
 
 ### Source
 
