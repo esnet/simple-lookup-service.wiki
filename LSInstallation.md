@@ -97,7 +97,7 @@ From a browser, try http://your-sLS.yourdomain.org:8090/lookup/records
 ## Configuring the Lookup Service
 The config files are found in /opt/lookup-service/etc
 
-## Lookup service general settings - lookupservice.yaml
+## sLS general settings - lookupservice.yaml
 ### Lookup Service settings
   - host - hostname or the ip address of the host where the lookup service is running. Default value: localhost
   - port - port where lookup service listens for connections. Default value: 8090
