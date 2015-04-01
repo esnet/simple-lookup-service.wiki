@@ -95,8 +95,9 @@ Log files can be found under: /var/log/lookup-service
 From a browser, try http://your-sLS.yourdomain.org:8090/lookup/records
 
 ## Configuring the Lookup Service
-The lookup service uses a yaml based configuration file(`lookupservice.yaml`). The current lookup service supports the following options:
+The config files are found in /opt/lookup-service/etc
 
+## Lookup service general settings - lookupservice.yaml
 ### Lookup Service settings
   - host - hostname or the ip address of the host where the lookup service is running. Default value: localhost
   - port - port where lookup service listens for connections. Default value: 8090
@@ -117,7 +118,7 @@ The lookup service uses a yaml based configuration file(`lookupservice.yaml`). T
   - pruneInterval - interval at which the stale entries are removed from the database
   - pruneThreshold -  the duration for which expired records can live in the database before they are renewed or cleaned up
 
-## queueservice.yaml
+## Publisher settings - queueservice.yaml
 ### queue settings
   - queueservice - on/off, on if you want the node to act as publisher
   - host -  the message exchange point(s)
