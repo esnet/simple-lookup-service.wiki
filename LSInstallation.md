@@ -97,7 +97,7 @@ From a browser, try http://your-sLS.yourdomain.org:8090/lookup/records
 ## Configuring the Lookup Service
 The config files are found in /opt/lookup-service/etc.  
 
-The sLS can be configured as a core node or a cache node.
+The sLS can be configured as a *core* node or a *cache* node.
 
 ## Core node
 A core node allows toolkits and services to register, renew or delete registrations and may or may not run a publisher. But, it does not run *subscriber*.  
