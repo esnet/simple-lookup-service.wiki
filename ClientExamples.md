@@ -127,4 +127,16 @@ print $interface_mtu;
 # Python Client (Query)
 We have a very basic python client for making query requests. The client automatically downloads the bootstrap file and gets the list of sLS nodes and sends parallel requests to all the nodes in the list. As a result, the response time is significantly improved.
 
-The client can be downloaded from: http://github.com/esnet/simple-lookup-service/tree/master/lookup/simple-lookup-service-client-python
+The client can be downloaded from: http://github.com/esnet/simple-lookup-service/tree/master/lookup/simple-lookup-service-client-python  
+
+## Example to find number of services registered in the sLS
+
+```
+from sls_client.records import *
+from sls_client.query import *
+
+hosts = get_hosts()
+queryString = 'type=service'
+response = query(queryString,hosts)
+print len(response)
+```
