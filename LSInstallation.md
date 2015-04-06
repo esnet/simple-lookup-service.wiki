@@ -127,9 +127,9 @@ The cache nodes are present to improve query performance.
 The files that need to be edited to configure a node as cache are:  
   - lookupservice.yaml
   - subscriber.yaml
-  - queueservice.yaml (turn off service only)
+  - queueservice.yaml (turn off service)
 
-For this version of sLS running a publisher in cache has not been tested. So, we must turn of queueservice in the queueservice.yaml file.
+For this version of sLS running a publisher in cache has not been tested. So, we must turn off queueservice in the queueservice.yaml file.
 
 ## Config files
 ## sLS general settings - lookupservice.yaml
