@@ -106,7 +106,7 @@ The core nodes are the source of truth in the sLS system.
 
 To configure the core node the following config files need to be edited.
   - lookupservice.yaml
-  - queueservice.yaml
+  - queueservice.yaml  
 The config file details are explained have been covered in the next section.  
 
 ## Cache node
