@@ -95,8 +95,33 @@ Log files can be found under: /var/log/lookup-service
 From a browser, try http://your-sLS.yourdomain.org:8090/lookup/records
 
 ## Configuring the Lookup Service
-The config files are found in /opt/lookup-service/etc
+The config files are found in /opt/lookup-service/etc.  
 
+The sLS can be configured as a core node or a cache node.
+
+## Core node
+A core node allows toolkits and services to register, renew or delete registrations and may or may not run a publisher. But, it does not run *subscriber*.  
+
+The core nodes are the source of truth in the sLS system.
+
+To configure the core node the following config files need to be edited.
+  - lookupservice.yaml
+  - queueservice.yaml
+The config file details are explained have been covered in the next section.  
+
+## Cache node
+A cache node caches information from one or more core nodes. The nodes to do not allow any registrations, renewals or deletions directly from the services. Only the sLS core nodes can pass this information to the cache nodes.   
+
+The cache nodes are present to improve query performance. 
+
+The files that need to be edited to configure a node as cache are:  
+  - lookupservice.yaml
+  - subscriber.yaml
+  - queueservice.yaml (turn off service only)
+
+For this version of sLS running a publisher in cache has not been tested. So, we must turn of queueservice in the queueservice.yaml file.
+
+## Config files
 ## sLS general settings - lookupservice.yaml
 ### Lookup Service settings
   - host - hostname or the ip address of the host where the lookup service is running. Default value: localhost
