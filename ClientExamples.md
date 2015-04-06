@@ -135,8 +135,7 @@ The client can be downloaded from: http://github.com/esnet/simple-lookup-service
 from sls_client.records import *
 from sls_client.query import *
 
-hosts = get_hosts()
 queryString = 'type=service'
-response = query(queryString,hosts)
+response = query(queryString)
 print len(response)
 ```
