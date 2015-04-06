@@ -5,6 +5,7 @@ We have clients available in the following languages:
   1. Command Line
   1. Perl
   1. Java
+  1. Python (query)
 
 # Command Line Client examples
 
@@ -122,3 +123,8 @@ my $interface_capacity = $res->getInterfaceCapacity()->[0]("host"],"group-domain
 my $interface_mtu = $res->getInterfaceMTU()->[0];
 print $interface_mtu;
 ```
+
+# Python Client (Query)
+We have a very basic python client for making query requests. The client automatically downloads the bootstrap file and gets the list of sLS nodes and sends parallel requests to all the nodes in the list. As a result, the response time is significantly improved.
+
+The client can be downloaded from: http://github.com/esnet/simple-lookup-service/tree/master/lookup/simple-lookup-service-client-python
