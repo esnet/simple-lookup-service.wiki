@@ -182,7 +182,4 @@ We recommend monitoring the VM/host using Nagios.
 
 ### Plugins
    - Basic checks - (port - 8090 and ping)
-   - Custom
-perfSONAR project has a custom Nagios plugin. It can be found here: http://github.com/perfsonar/nagios/blob/master/bin/check_sls.pl
-
-The plugin checks the number of records registered in the sLS. So, the best way to configure the critical and warning threshold values will be let the sLS run in production for a day or two to get an idea of the load on sLS and set the values based on the number of registrations in the sLS. 
+   - Custom - perfSONAR project has a custom Nagios plugin. It can be found here: http://github.com/perfsonar/nagios/blob/master/bin/check_sls.pl. The plugin checks the number of records registered in the sLS. So, the best way to configure the critical and warning threshold values will be let the sLS run in production for a day or two to get an idea of the load on sLS and set the values based on the number of registrations in the sLS. 
