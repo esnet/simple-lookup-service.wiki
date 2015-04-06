@@ -15,7 +15,9 @@ The following hardware configuration is recommended:
 # Ports (ACLs)  
 The sLS requires the following ports to be open
   - 8090
-  - 61616 (open only to known core nodes and message exchnge points)
+  - 61616 It is recommended to protect this port on message exchange points and caches (Access must be given to other message exchange points and publishers.)
+
+
 
 # Installation
 
