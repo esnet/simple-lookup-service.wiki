@@ -22,12 +22,14 @@ Perl clients can be found in the perfSONAR repo: http://github.com/perfsonar/per
 ## 3. Java
 Java clients can be downloaded here: http://github.com/esnet/simple-lookup-service/tree/master/lookup/
 
-To build, run  ```
+To build, run  
+```
 mvn install -DskipTests
 ```
 
 ## 4. Python
-Only query client is supported at this time. The python client is available in PyPi.
+Only query client is supported at this time. The python client is available in PyPi. (
+https://pypi.python.org/simple/sls-client/)
 
 To install: run
 
