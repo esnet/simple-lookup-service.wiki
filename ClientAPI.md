@@ -37,7 +37,7 @@ To install: run
 easy_install sls-client
 ```
 
-Two wrapper functions are also available:  
+Two wrapper functions are available:  
 1) sls_dig - to retrieve information about a host  
 2) find_ps_ma - retrieves a list of MAs that has test results for a given host or IP  
 
