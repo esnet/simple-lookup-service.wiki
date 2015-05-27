@@ -6,6 +6,39 @@ The Simple Lookup Service has been designed to be generic and easy to use. Even 
 
 The aim of this document is to specify a common client API for all the languages. This will allow users to easily switch between different client libraries and in developing their own client libraries in other languages.
 
+We have clients in the following languages:
+1. Command line
+2. Perl
+3. Java 
+4. Python (query only)
+
+# Installation
+## 1. Command Line
+The command line arguments can be found here: http://github.com/esnet/simple-lookup-service/tree/master/lookup/simple-lookup-service-client-examples
+
+## 2. Perl 
+Perl clients can be found in the perfSONAR repo: http://github.com/perfsonar/perl-shared/tree/master/lib/SimpleLookupService
+
+## 3. Java
+Java clients can be downloaded here: http://github.com/esnet/simple-lookup-service/tree/master/lookup/
+
+To build, run  ```
+mvn install -DskipTests
+```
+
+## 4. Python
+Only query client is supported at this time. The python client is available in PyPi.
+
+To install: run
+
+```
+easy_install sls-client
+```
+
+Two wrapper functions are also available:
+1) sls_dig - to retrieve information about a host
+2) find_ps_ma - retrieves a list of MAs that has test results for a given host or IP
+
 # Client
 
 The following is a curl based example for a registration request:
