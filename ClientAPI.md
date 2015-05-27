@@ -6,7 +6,7 @@ The Simple Lookup Service has been designed to be generic and easy to use. Even 
 
 The aim of this document is to specify a common client API for all the languages. This will allow users to easily switch between different client libraries and in developing their own client libraries in other languages.
 
-We have clients in the following languages:
+We have clients in the following languages:  
 1. Command Line  
 2. Perl  
 3. Java  
