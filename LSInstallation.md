@@ -173,7 +173,7 @@ For this version of sLS running a publisher in cache has not been tested. So, we
     queue:
         queueservice: 'on'
         host: 
-           - 'host-name' 
+           - ['host-name1','host-name2']
         port: 61616
         protocol: 'tcp'
         batch_size: 500
