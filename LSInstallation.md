@@ -171,18 +171,18 @@ For this version of sLS running a publisher in cache has not been tested. So, we
 ### Sample queueservice.yml for publisher
     
     queue:
-        queueservice: 'off'
+        queueservice: 'on'
         host: 
-           - 'localhost'
+           - 'host-name' 
         port: 61616
         protocol: 'tcp'
         batch_size: 500
-    push_interval: 90
+        push_interval: 90
 
     #Messages
     message:
         persistent: false
-        ttl: 120
+        ttl: 3600
 
 ## Cache settings - subscriber.yaml
 
