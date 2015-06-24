@@ -168,6 +168,21 @@ For this version of sLS running a publisher in cache has not been tested. So, we
     persistent - true/false, false if you do not want message exchange point to store messages
     ttl - ttl of the messages sent to message exchange point. (default: 3600)
 
+### Sample queueservice.yml for publisher
+    
+    queue:
+        queueservice: 'off'
+        host: 
+           - 'localhost'
+        port: 61616
+        protocol: 'tcp'
+        batch_size: 500
+    push_interval: 90
+
+    #Messages
+    message:
+        persistent: false
+        ttl: 120
 
 ## Cache settings - subscriber.yaml
 
