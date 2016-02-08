@@ -47,7 +47,7 @@ For example, get info for a particular host:
 
 # Perl Client examples
 The Perl Client can be found here:
-https://code.google.com/p/perfsonar-ps/source/browse/#git%2FShared%2Flib%2FSimpleLookupService
+http://github.com/perfsonar/perl-shared/tree/master/lib/SimpleLookupService
 
 ## Registration
 Registering a service record to the sLS
