@@ -119,7 +119,7 @@ my ($resCode, $res) = $query->query( $query_object );
 # do something with the result
 
 $res = shift @$res;
-my $interface_capacity = $res->getInterfaceCapacity()->[0]("host"],"group-domains":"es.net","host-name":["nash-owamp.es.net"],"host-OS":"Linux"}');
+my $interface_capacity = $res->getInterfaceCapacity()->[0]["host"],"group-domains":"es.net","host-name":["nash-owamp.es.net"],"host-OS":"Linux"}');
 my $interface_mtu = $res->getInterfaceMTU()->[0];
 print $interface_mtu;
 ```
