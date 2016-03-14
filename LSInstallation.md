@@ -74,10 +74,6 @@ If you want to have logRotation set
 Mongodb does not initiate logRotation. To force MongoDB to rotate the logs, add a crontab to send a SIGUSR1 signal to mongod process     
    _kill -s USR1 \`cat /var/run/mongodb/mongod.pid \`_ 
 
-2. **maxIncomingConnections**
-The number of maximum connections inthe default pool is 5. To increase this, set
-    `maxIncomingConnections: 20`
-
 For more information, refer: http://docs.mongodb.org/manual/reference/configuration-options/
 
 
