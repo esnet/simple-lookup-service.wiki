@@ -1,6 +1,6 @@
 # Introduction
 
-This page shows you how to upgrade the simple Lookup Service. If this is a new install, then you may want to refer to this: [LSInstallation](https://github.com/esnet/simple-lookup-service/wiki/LSInstallation)
+This page shows you how to upgrade the Simple Lookup Service. If this is a new install, then you may want to refer to this: [LSInstallation](https://github.com/esnet/simple-lookup-service/wiki/LSInstallation)
 
 # System Requirements  
 The following hardware configuration is recommended:
