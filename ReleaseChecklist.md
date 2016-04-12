@@ -9,5 +9,6 @@ When cutting a new rpm, check the following
       * Version number in rpm
       * New install rpm: Does the config file have default values (host:'localhost',port:8090)
       * Updating rpm: Is the rpm replacing the existing config file?(It must not replace. The default config file should be created as a separate file if a config file already exists)
+* Push to repo
 
   
