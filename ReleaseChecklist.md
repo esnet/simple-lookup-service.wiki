@@ -2,7 +2,7 @@
 
 Building sLS rpm
 * First, update mvn to the release version(Eg: x.y)
-   `mvn versions:set -DnewVersion=x.y`  
+   `mvn versions:set -DnewVersion=x.y`    
    `mvn versions:commit`
 
 * Next, update lookup-service.spec to release version
