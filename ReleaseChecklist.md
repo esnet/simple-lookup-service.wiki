@@ -6,8 +6,8 @@ When cutting a new rpm, check the following
 * Sign rpm with perfsonar key
 * Deploy on test host 
 * Check rpm for the following:
-      Version number in rpm
-      New install rpm: Does the config file have default values (host:'localhost',port:8090)
-      Updating rpm: Is the rpm replacing the existing config file?(It should not)
+      * Version number in rpm
+      * New install rpm: Does the config file have default values (host:'localhost',port:8090)
+      * Updating rpm: Is the rpm replacing the existing config file?(It should not)
 
   
