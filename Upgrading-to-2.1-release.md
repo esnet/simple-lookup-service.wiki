@@ -13,7 +13,6 @@ The sLS requires the following ports to be open
   - 8090
 
 #### Upgrade process
-1. Configure and Run MongoDB. Follow instructions from here:
-http://docs.mongodb.org/manual/tutorial/install-mongodb-on-red-hat/#for-the-latest-stable-release-of-mongodb
+1. Configure and Run MongoDB. Follow instructions from here: [MongoDB Installation](https://docs.mongodb.org/manual/tutorial/install-mongodb-on-red-hat/#configure-the-package-management-system-yum)
 Config file: /etc/mongod.conf
 1.  
