@@ -1,7 +1,7 @@
 (This is a growing list of items to be checked when doing a new release.)
 
 Building sLS rpm
-* First, update mvn to the release version(Eg: x.y)
+* First, update mvn to the release version(Eg: x.y)  
    `mvn versions:set -DnewVersion=x.y`    
    `mvn versions:commit`
 
