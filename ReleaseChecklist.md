@@ -1,8 +1,18 @@
 (This is a growing list of items to be checked when doing a new release.)
 
-When cutting a new rpm, check the following
-* Update rpm number to the release number
-* Build rpm 
+Building sLS rpm
+* First, update mvn to the release version(Eg: x.y)
+   `mvn versions:set -DnewVersion=x.y`
+   `mvn versions:commit`
+
+* Next, update lookup-service.spec to release version
+
+* Then, update rpm-build-script to the latest version
+
+* Finally, build rpm
+
+After building rpm, check the following
+* Does rpm release number match the actual release number
 * Sign rpm with perfsonar key
 * Deploy on test host 
 * Check rpm for the following:
