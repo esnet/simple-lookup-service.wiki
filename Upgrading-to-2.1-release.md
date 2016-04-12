@@ -12,7 +12,7 @@ The following hardware configuration is recommended:
 The sLS requires the following ports to be open
   - 8090
 
-#### Upgrade process
+# Upgrade process
 1. Configure MongoDB yum repo and install MongoDB 3.x. Follow instructions from here: [MongoDB Installation](https://docs.mongodb.org/manual/tutorial/install-mongodb-on-red-hat/#configure-the-package-management-system-yum)  
 1. Configure MongoDB.  Config file: /etc/mongod.conf.
 1. Run mongodb - service mongodb start
