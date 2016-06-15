@@ -166,7 +166,7 @@ For this version of sLS running a publisher in cache has not been tested. So, we
 
 ## Publisher settings - queueservice.yaml
 ### queue settings
-  - queueservice - on/off, on if you want the node to act as publisher
+  - queueservice - on/off, set it to off
   - host -  the message exchange point(s) [ps-mexchg.es.net.ps-mexchg-west.es.net]
   - port - message exchange point port (default: 61616)
   - protocol - protocol to communicate to message exchange point. Set it to 'tcp'
