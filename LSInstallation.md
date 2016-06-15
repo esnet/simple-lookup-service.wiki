@@ -26,7 +26,7 @@ The sLS requires the following ports to be open
 ### RPM
 
 The SimpleLookupService rpm is available in yum repo here: 
-http://software.internet2.edu/rpms/el6/i386/main/RPMS/lookup-service-2.0-2.noarch.rpm
+http://software.internet2.edu/rpms/el6/i386/main/RPMS/lookup-service-2.1-2.noarch.rpm
 
 ### Source
 
