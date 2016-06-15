@@ -20,7 +20,7 @@ The sLS requires the following ports to be open
     * If you have I2 repo configured then run:  
       `yum clean all`  
       ` yum update` 
-    * If not, then download rpm from here and install using yum: [lookup-service-2.1-1.noarch.rpm]     (http://software.internet2.edu/rpms/el6/x86_64/main/RPMS/lookup-service-2.1-1.noarch.rpm)
+    * If not, then download rpm from here and install using yum: [lookup-service-2.1-2.noarch.rpm]     (http://software.internet2.edu/rpms/el6/x86_64/main/RPMS/lookup-service-2.1-2.noarch.rpm)
 1. Ensure lookup-service config has the correct host-name and port: (/etc/lookup-service/lookupservice.yaml)
 1. Restart lookup-service: `service lookup-service restart`
 1. Go to: http://<hostname:8090>/lookup/records to check if your lookup service is up and running.
