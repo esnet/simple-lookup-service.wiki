@@ -26,3 +26,20 @@ Some example queries are given here:
        "_source":["host-name"]
       }
 
+
+### Display all es.net domain records using elasticserch python client
+    from elasticsearch import Elasticsearch
+    from elasticsearch.helpers import bulk, streaming_bulk
+    from sls_client.query import *
+    from sls_client.records import *
+
+    es = Elasticsearch([{'host':<REPLACE-HOSTNAME>}])
+    index="perfsonar"
+
+    res = es.search(index=index, q='group-domains:es.net')
+
+    print("Got %d Hits:" % res['hits']['total'])
+
+    res = es.search(index=index, q='group-domains:es.net', size=res['hits']['total'])
+    for hit in res['hits']['hits']:
+    print(hit["_source"])
