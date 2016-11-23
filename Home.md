@@ -66,13 +66,13 @@ The sLS data is represented as simple key-value pairs and the API is in JSON. Ou
 The Simple Lookup Service(sLS) node is the basic building block of sLS architecture. As shown in figure, the sLS node consists of API and the database. 
 ![sLS Building Block](https://raw.githubusercontent.com/esnet/simple-lookup-service/master/docs/images/sLS_basic_building_block.jpg)
 
-Depending on the architecture, this sLS node may be configured as one of the following:
-  - core/source node - this node is the source of truth. This is where clients will register/edit records. The sLS architecture will contain *one* or more nodes of this type.
-  - cache node - As the name suggests, this node will cache data from core/source node and helps in optimizing query performance. This node does not accept registrations or edits to the records.The sLS architecture may contain *zero* or more nodes of this type.
+This sLS node is the source of truth. This is where clients will register/edit records. The sLS architecture will contain *one* or more nodes of this type.
+
+### sLS Cache/Aggregator
+This node will aggregate data from all the core/source nodes and will help in optimizing query performance. This node does not accept registrations or edits to the records.The sLS architecture may contain *zero* or more nodes of this type.
 ![sLS Architecture](https://raw.githubusercontent.com/esnet/simple-lookup-service/master/docs/images/sLS_architecture.jpg)
 
 For more details, please refer to [this page](DesignDocuments)
-
 
 # Clients
 The Simple Lookup Service is simple and easy to use that it can be used directly by command line clients like curl. In addition, we intend to provide client libraries in Perl, Python and Java. Developers can use these client libraries to develop web applications or use with third party software to interact with sLS. 
