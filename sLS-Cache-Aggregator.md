@@ -1,3 +1,4 @@
-The sLS Cache/Aggregator consists of 2 components  
+The sLS Cache/Aggregator consists of 2 components:  
+
 1. lookup-service-subscriber for receiving messages  
-elasticsearch to store the messages
+1. elasticsearch to store the messages
