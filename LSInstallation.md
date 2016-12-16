@@ -57,7 +57,8 @@ Download Mongo DB and install it. It’s official site: http://www.mongodb.org/d
 If you are using CentOS, RedHat or Fedora, you can use yum to install MongoDB.
 The instructions can be found here: http://docs.mongodb.org/manual/tutorial/install-mongodb-on-redhat-centos-or-fedora-linux/
 
-To configure MongoDB, refer to [Configuring MongoDB](https://github.com/esnet/simple-lookup-service/wiki/MongoDB-Configuration)
+To configure MongoDB, refer to [Configuring MongoDB](https://github.com/esnet/simple-lookup-service/wiki/MongoDB-Configuration)  
+
 ### Java installation
 The Java jdk downloads can be found here: http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
@@ -74,6 +75,8 @@ After checking out the source, run the following
   1. cd `<`project`>`/tags/release-2.2/
   1. mvn install -DskipTests
   1. Copy the jar file and config files to wherever you wish to install them
+
+To start/stop the lookup-service: [Starting/Stopping sLS](https://github.com/esnet/simple-lookup-service/wiki/Running-sLS-Core-server)  
 
 ## Configuring the Lookup Service
 The config files are found in /opt/lookup-service/etc.  
@@ -94,68 +97,6 @@ A cache node aggregates information from all the core nodes. These nodes do not 
 The files that need to be edited to configure a node as cache are:  
   - subscriber.yaml
 Please follow the sections below for the configuration details
-
-For this version of sLS running a publisher in cache has not been tested. So, we must turn off queueservice in the queueservice.yaml file.
-
-## Config files
-## sLS general settings - lookupservice.yaml
-### Lookup Service settings
-  - host - hostname or the ip address of the host where the lookup service is running. Default value: localhost
-  - port - port where lookup service listens for connections. Default value: 8090
-  - (lease) max - in seconds, maximum lease time that can be granted to a record. Default value: 2592000
-  - (lease) min - in seconds, minimum lease time that can be granted to a record. Default value: 7200
-  - (lease) default - in seconds, if no lease time is requested, this is granted. Default value: 1800
-  - coreservice - on/off, on if you want this node to be core sLS node(not cache)
-  - cacheservice - on/off, on if you want this node to be a cache
-
-### Database settings
-
-  - DBUrl - the host name where MongoDB is running. Default value: 127.0.0.1
-  - DBPort - the port number where MongoDB is running. Default value: 27017
-  - DBName - name of the database. Default value: LookupService
-  - DBCollName - name of the collection name. Default value: services
-  - username - username for access (future)
-  - password - password for access (future)
-  - pruneInterval - interval at which the stale entries are removed from the database
-  - pruneThreshold -  the duration for which expired records can live in the database before they are renewed or cleaned up
-
-## Publisher settings - queueservice.yaml
-### queue settings
-  - queueservice - on/off, set it to off
-  - host -  the message exchange point(s) [ps-mexchg.es.net.ps-mexchg-west.es.net]
-  - port - message exchange point port (default: 61616)
-  - protocol - protocol to communicate to message exchange point. Set it to 'tcp'
-  - batch_size - number of records to be sent in push operation to message exchange point(Default: 500)
-  - push_interval - the interval at which push operation needs to be done.
-
-### Messages
-    persistent - true/false, false if you do not want message exchange point to store messages
-    ttl - ttl of the messages sent to message exchange point. (default: 3600)
-
-### Sample queueservice.yml for publisher
-    
-    queue:
-        queueservice: 'on'
-        host: 
-           - ['host-name1','host-name2']
-        port: 61616
-        protocol: 'tcp'
-        batch_size: 500
-        push_interval: 90
-
-    #Messages
-    message:
-        persistent: false
-        ttl: 3600
-
-## Cache settings - subscriber.yaml
-
-For each cache, set the following:
-  - name - name of the cache
-  - type - replication/archive. replication performs DBCleanup. archive does not
-  - publishers - list of publishers
-      - locator - publisher locator
-      - queries - key-value filter for data. Only single key-value pair can be used. (Eg: type: "service")Use "*" if you want all.
 
 
 ## Monitoring  
