@@ -18,7 +18,6 @@ The sLS requires the following ports to be open
   - 61616 It is recommended to protect this port on message exchange points and caches (Access must be given to other message exchange points and publishers.)
 
 
-
 # Installation
 
 ## Download
@@ -26,7 +25,7 @@ The sLS requires the following ports to be open
 ### RPM
 
 The SimpleLookupService rpm is available in yum repo here: 
-http://software.internet2.edu/rpms/el6/i386/main/RPMS/lookup-service-2.1-2.noarch.rpm
+http://software.internet2.edu/rpms/el6/i386/main/RPMS/lookup-service-2.2-8.noarch.rpm
 
 ### Source
 
@@ -43,7 +42,7 @@ Note:
 
 This software requires the following:
   1. MongoDB
-  1. java-1.6.0-openjdk
+  1. java-1.8.0-openjdk
 	
 In addition,
 
@@ -90,7 +89,7 @@ Download rpm and use yum to install it.
 **Source Install**  
 
 After checking out the source, run the following
-  1. cd `<`project`>`/tags/release-0.1/
+  1. cd `<`project`>`/tags/release-2.2/
   1. mvn install -DskipTests
   1. Copy the jar file and config files to wherever you wish to install them
 
@@ -118,8 +117,6 @@ From a browser, try http://your-sLS.yourdomain.org:8090/lookup/records
 ## Configuring the Lookup Service
 The config files are found in /opt/lookup-service/etc.  
 
-The sLS can be configured as a *core* node or a *cache* node.
-
 ## Core node
 A core node allows toolkits and services to register, renew or delete registrations and may or may not run a publisher. But, it does not run *subscriber*.  
 
@@ -128,17 +125,14 @@ The core nodes are the source of truth in the sLS system.
 To configure the core node the following config files need to be edited.
   - lookupservice.yaml
   - queueservice.yaml  
-The config file details are explained have been covered in the next section.  
+Please follow the sections below for the configuration details.
 
-## Cache node
-A cache node caches information from one or more core nodes. The nodes to do not allow any registrations, renewals or deletions directly from the services. Only the sLS core nodes can pass this information to the cache nodes.   
-
-The cache nodes are present to improve query performance. 
+## Aggregator/Cache node
+A cache node aggregates information from all the core nodes. These nodes do not allow any registrations, renewals or deletions directly from the services. Only the sLS core nodes can pass this information to the cache nodes.   
 
 The files that need to be edited to configure a node as cache are:  
-  - lookupservice.yaml
   - subscriber.yaml
-  - queueservice.yaml (turn off service)
+Please follow the sections below for the configuration details
 
 For this version of sLS running a publisher in cache has not been tested. So, we must turn off queueservice in the queueservice.yaml file.
 
