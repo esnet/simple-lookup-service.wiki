@@ -89,7 +89,8 @@ The core nodes are the source of truth in the sLS system.
 To configure the core node the following config files need to be edited.
   - lookupservice.yaml
   - queueservice.yaml  
-Please follow the sections below for the configuration details.
+
+For configuration details, please refer [here ](https://github.com/esnet/simple-lookup-service/wiki/Configuring-sLS-Core-Server)
 
 ## Aggregator/Cache node
 A cache node aggregates information from all the core nodes. These nodes do not allow any registrations, renewals or deletions directly from the services. Only the sLS core nodes can pass this information to the cache nodes.   
@@ -104,4 +105,4 @@ We recommend monitoring the VM/host using Nagios.
 
 ### Plugins
    - Basic checks - (port - 8090 and ping)
-   - Custom - perfSONAR project has a custom Nagios plugin. It can be found here: http://github.com/perfsonar/nagios/blob/master/bin/check_sls.pl. The plugin checks the number of records registered in the sLS. So, the best way to configure the critical and warning threshold values will be let the sLS run in production for a day or two to get an idea of the load on sLS and set the values based on the number of registrations in the sLS. 
+   - Custom - perfSONAR project has a custom Nagios plugin. It can be found here: http://github.com/perfsonar/nagios/blob/master/bin/check_sls.pl. The plugin checks the number of records registered in the sLS. The best way to configure the critical and warning threshold values for the plugin will be to let the sLS run in production for a day or two to get an idea of the load on sLS and set the values based on the number of registrations in the sLS. 
