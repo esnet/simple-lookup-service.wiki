@@ -1,5 +1,7 @@
 This page gives an overview of simple lookup service
 
+For installation instructions, click here: [Ls Installation](https://github.com/esnet/simple-lookup-service/wiki/LSInstallation)
+
 # Introduction
 The Simple Lookup Service(sLS) is a REST/JSON based lookup service written in Java.
 
