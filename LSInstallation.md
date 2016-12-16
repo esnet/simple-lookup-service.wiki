@@ -1,4 +1,5 @@
 # sLS Installation Guide
+This document explains the installation of sLS Core Node. To install cache node, please click here.
 
 # Introduction
 
@@ -91,14 +92,6 @@ To configure the core node the following config files need to be edited.
   - queueservice.yaml  
 
 For configuration details, please refer [here ](https://github.com/esnet/simple-lookup-service/wiki/Configuring-sLS-Core-Server)
-
-## Aggregator/Cache node
-A cache node aggregates information from all the core nodes. These nodes do not allow any registrations, renewals or deletions directly from the services. Only the sLS core nodes can pass this information to the cache nodes.   
-
-The files that need to be edited to configure a node as cache are:  
-  - subscriber.yaml
-Please follow the sections below for the configuration details
-
 
 ## Monitoring  
 We recommend monitoring the VM/host using Nagios. 
