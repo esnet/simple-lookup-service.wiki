@@ -57,6 +57,7 @@ Download Mongo DB and install it. It’s official site: http://www.mongodb.org/d
 If you are using CentOS, RedHat or Fedora, you can use yum to install MongoDB.
 The instructions can be found here: http://docs.mongodb.org/manual/tutorial/install-mongodb-on-redhat-centos-or-fedora-linux/
 
+To configure MongoDB, refer to [Configuring MongoDB](https://github.com/esnet/simple-lookup-service/wiki/MongoDB-Configuration)
 ### Java installation
 The Java jdk downloads can be found here: http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
