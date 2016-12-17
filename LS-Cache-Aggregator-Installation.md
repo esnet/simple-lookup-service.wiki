@@ -56,7 +56,7 @@ The files that need to be edited to configure a node as cache are:
   - subscriber.yaml
 Please follow the sections below for the configuration details
 
-### Installing Lookup Service
+## Installing Lookup Service
 
 #### CentOS
 
