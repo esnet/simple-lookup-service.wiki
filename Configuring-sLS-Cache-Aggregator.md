@@ -4,13 +4,13 @@ Sample Configuration file:
 
      queue:
        - type: "rabbitmq"
-         name: "dev-queue1"
-         host: "ps-mexchg-west.es.net"
+         name: "dev-queue"
+         host: "localhost"
          username: "abc"
          password: "xyz"
-         vhost: "perfsonar"
+         vhost: "vhostname"
          port: 5672
-         exchange_name: "sls_exchange"
+         exchange_name: "exhange_name"
          exchange_type: "fanout"
          queue_durability: true
          queue_exclusive: true
