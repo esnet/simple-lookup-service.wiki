@@ -1,5 +1,6 @@
-Sample Configuration file
-Contact perfsonar developers for the perfsonar rabbitmq exchange credentials.
+Contact perfsonar developers for the perfsonar rabbitmq exchange credentials.  
+
+Sample Configuration file:  
 
      queue:
        - type: "rabbitmq"
