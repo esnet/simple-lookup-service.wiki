@@ -67,3 +67,5 @@ Download [rpm](http://software.internet2.edu/rpms/el6/x86_64/RPMS.main/lookup-se
 Coming soon!!
 
 To start/stop the lookup-service: `service lookup-service-subscriber start|stop`
+
+To configure the cache, please refer to [instructions here](https://github.com/esnet/simple-lookup-service/wiki/Configuring-sLS-Cache-Aggregator)
