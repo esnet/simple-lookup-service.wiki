@@ -10,7 +10,7 @@ We provide an rpm and source based install for CentOS. For any other flavor of l
 # System Requirements  
 The following hardware configuration is recommended:
   - Hard disk =  50G-100G
-  - Memory - 2G-4G
+  - Memory - 4G
   - Cores - 2-4
 
 # Ports (ACLs)  
@@ -81,6 +81,7 @@ To start/stop the lookup-service: [Starting/Stopping sLS](https://github.com/esn
 
 ## Configuring the Lookup Service
 The config files are found in /opt/lookup-service/etc.  
+For configuration details, please refer [here ](https://github.com/esnet/simple-lookup-service/wiki/Configuring-sLS-Core-Server)
 
 ## Core node
 A core node allows toolkits and services to register, renew or delete registrations and may or may not run a publisher. But, it does not run *subscriber*.  
