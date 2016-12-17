@@ -68,7 +68,7 @@ The Java jdk downloads can be found here: http://www.oracle.com/technetwork/java
 #### CentOS
 
 **RPM Install**  
-Download rpm and use yum to install it. 
+Download [rpm](http://software.internet2.edu/rpms/el6/i386/main/RPMS/lookup-service-2.2-8.noarch.rpm) and use yum to install it. 
 
 **Source Install**  
 
