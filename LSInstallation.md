@@ -1,5 +1,5 @@
 # sLS Installation Guide
-This document explains the installation of sLS Core Node. To install cache node, please click here.
+This document explains the installation of sLS Core Node. To install cache node, please [click here](https://github.com/esnet/simple-lookup-service/wiki/LS-Cache-Aggregator-Installation).
 
 # Introduction
 
