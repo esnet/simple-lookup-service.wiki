@@ -42,17 +42,24 @@
       pruneThreshold: 300
 
 ## Publisher settings - queueservice.yaml
-### queue settings
+### General settings
   - queueservice - on/off, set it to off
-  - host -  the message exchange point(s) [ps-mexchg.es.net.ps-mexchg-west.es.net]
-  - port - message exchange point port (default: 61616)
-  - protocol - protocol to communicate to message exchange point. Set it to 'tcp'
-  - batch_size - number of records to be sent in push operation to message exchange point(Default: 500)
-  - push_interval - the interval at which push operation needs to be done.
+  - batch_size - number of records to be sent in a single push operation to message exchange point.
+  - push_interval - the max interval to wait for push operation needs to be done.
+  - polling_interval - the interval at which publisher checks for messages that need to be sent. If number of records specified in 'batch_size' is met or if push_interval is reached, the messages are sent.
 
-### Messages
-    persistent - true/false, false if you do not want message exchange point to store messages
-    ttl - ttl of the messages sent to message exchange point. (default: 3600)
+### rabbitmq settings
+  - host -  the message exchange point 
+  - username - message_exchange point user name
+  - password:  message exchange point password
+  - vhost - the name of the virtual host
+
+### exchange settings  
+  - exchange_name - exchange name in the message exchange point
+  - exchange_type - type of exchange (fanout)  
+  - durable - should the exchange survive reboots? (true/false)
+
+
 
 ### Sample queueservice.yml for publisher  
 
