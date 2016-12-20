@@ -54,18 +54,18 @@
     persistent - true/false, false if you do not want message exchange point to store messages
     ttl - ttl of the messages sent to message exchange point. (default: 3600)
 
-### Sample queueservice.yml for publisher
-    
-    queue:
-        queueservice: 'on'
-        host: 
-           - ['host-name1','host-name2']
-        port: 61616
-        protocol: 'tcp'
-        batch_size: 500
-        push_interval: 90
+### Sample queueservice.yml for publisher  
 
-    #Messages
-    message:
-        persistent: false
-        ttl: 3600
+     queueservice: 'on'
+     batch_size: 300
+     push_interval: 300000
+     polling_interval: 10000
+
+     host: 'ps-mexchg-west.es.net'
+     username: "abc"
+     password: "xyz"
+     vhost: "perfsonar"
+
+     exchange_name: "sls_exchange1"
+     exchange_type: "fanout"
+     durable: true
