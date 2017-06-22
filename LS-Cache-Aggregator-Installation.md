@@ -48,6 +48,10 @@ If you are installing from source, then you will need
 Download elasticsearch and install it. It’s official site: https://www.elastic.co/products/elasticsearch
 
 Installation Instructions can be found [here](https://www.elastic.co/downloads/elasticsearch)
+
+Make sure you configure elasticsearch to restart after system reboots!!
+
+`sudo chkconfig --add elasticsearch`
   
 
 ### Java installation
