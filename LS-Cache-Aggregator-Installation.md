@@ -73,3 +73,5 @@ Coming soon!!
 To start/stop the lookup-service-subscriber: `service lookup-service-subscriber start|stop`
 
 To configure the cache, please refer to [instructions here](https://github.com/esnet/simple-lookup-service/wiki/Configuring-sLS-Cache-Aggregator)
+
+If you are configuring a perfsonar cache, please contact the perfsonar-dev mailing list for auth credentials.
