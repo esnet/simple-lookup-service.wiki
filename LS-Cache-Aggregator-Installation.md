@@ -60,7 +60,7 @@ The files that need to be edited to configure a node as cache are:
   - subscriber.yaml
 Please follow the sections below for the configuration details
 
-## Installing Lookup Service
+## Installing Lookup Service Cache
 
 #### CentOS
 
@@ -70,6 +70,6 @@ Download [rpm](http://software.internet2.edu/rpms/el6/x86_64/RPMS.main/lookup-se
 **Source Install**  
 Coming soon!!
 
-To start/stop the lookup-service: `service lookup-service-subscriber start|stop`
+To start/stop the lookup-service-subscriber: `service lookup-service-subscriber start|stop`
 
 To configure the cache, please refer to [instructions here](https://github.com/esnet/simple-lookup-service/wiki/Configuring-sLS-Cache-Aggregator)
