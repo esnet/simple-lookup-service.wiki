@@ -15,7 +15,7 @@ The following examples use curl as the command line client
 
 **Example 1:**
 ```
-curl -v -H "Content-Type: application/json" –X POST -d '{"group-domains”:"es.net","service-locator":["nash-owamp.es.net"],"service-name":["ESnet-nash Ping Responder"],"service-type”:"ping","type”:"service"}' http://your-sLS.yourdomain.org:8090/lookup/records
+curl -v -H "Content-Type: application/json" –X POST -d '{"group-domains":"es.net","service-locator":["nash-owamp.es.net"],"service-name":["ESnet-nash Ping Responder"],"service-type":"ping","type":"service"}' http://your-sLS.yourdomain.org:8090/lookup/records
 ```
 
 **Example 2:**
