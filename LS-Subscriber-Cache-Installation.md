@@ -12,7 +12,7 @@ The following hardware configuration is recommended:
 # Ports (ACLs)  
 The sLS requires the following ports to be open
   - 5672
-  - 9200 
+  - 80/443
 
 # Download
 
