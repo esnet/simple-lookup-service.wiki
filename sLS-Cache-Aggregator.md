@@ -12,7 +12,7 @@ The latest version of elasticsearch (5.0.0) is used as the backend storage. The 
 Some example queries are given here:
 
 ### Querying for all hosts from the cache:
-    URL: http://<hostname:port>/perfsonar/records/_search
+    URL: http://<hostname>/sls-cache/perfsonar/records/_search
     {
      "query":{
     	 "bool":{
