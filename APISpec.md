@@ -200,18 +200,12 @@ One or more optional keys and their values may be specified. If no key-value is 
 
 All key-value pairs are considered to be unique. If there is more than one value for a key, the multiple values should be separated by a comma. 
 
-*max-results*: maximum number of key/value pairs to return. The last key/value pair contains the URL for the next set of key/value pairs.
-
-*skip*: (future implementation) the number of records to drop from the result. For example, if the result of a query contains 20 records and skip is 10, then the first 10 records will be dropped and only 10 records will be returned.
-
-*operator*: The Lookup Service can return ALL or ANY of the data that matches the key-value pairs. If ALL is specified then results satisfying all the specified key-value pairs are returned. For ANY, results matching any one of the specified key-value pairs is returned. Default is ALL.
+*operator*: ALL | ANY. If ALL is specified then records containing all the specified key-value pairs are returned. For ANY, records matching at least one of the specified key-value pairs are returned. Default is ALL.
 
 Example: /lookup/services?key1=value1&key2=value2&operator=ANY
 
 **RETURNS**: application/json
 list of service records with one or more keys. 
-
-*next*: (future implementation) contains the url for the next batch of results. This is used only when the result set is broken into small batches. If this parameter is not specified, it is assumed that there are no more result sets to be retrieved.
 
 _Example Format_: 
 ```
@@ -244,59 +238,9 @@ The Query API allows the special character `*` at the beginning or end of the va
 For example, to search for values that begin with abc for a particular key, say key1, use the following notation:
 http://`<`somehost`>`/lookup/services/?key1=abc`*`
 
-To search for values ending with abc,(future implementation) 
+To search for values ending with abc,
 
 http://`<`somehost`>`/lookup/services/?key1=`*`abc
 
-Currently, we support only suffix matching and do not allow other substring searches.
+Currently, we support only prefix and suffix matching and do not allow other substring searches.
 
-***
-
-# Subscribe
-The subscribe agent API is used to subscribe to a particular query. The API consists of a POST request. The query is expressed as a set of key-value pairs and is sent in the request body. The server processes the request and creates/retrieves queue(s) for the request and returns the details of the queue(s). The client can then listen  to the queue(s) on a separate channel for updates. 
-
-This is an optional API which the LS implementation may or may not choose to provide.
-
-**DESCRIPTION**:  Returns queue(s) for the query. If none is found, then creates one. 
-
-**URL**: lookup/subscribe
-
-**OPERATION**: POST
-
-**REQUEST PARAMETERS**: none
-
-**REQUEST**:
-
-The request body is specified in JSON.
-
-Zero or more key-value pairs associated with the records make up the request body. If no key-value pair is specified, all the records are returned. 
-All keys are unique. There can be more than one value for a key. In that case, a list is used.
-
-*operator*: The Lookup Service can return ALL or ANY of the data that matches the key-value pairs. If ALL is specified then results satisfying all the specified key-value pairs are returned. For ANY, results matching any one of the specified key-value pairs is returned. Default is ALL.
-
-When an empty body is sent, a resource to query all the records is created.
-
-Example: 
-```
-{operator: “<ALL/ANY>”,
-“<key1>”: “<value1>”,
- “<key2>”: “<value2>”,
- “<key3>”: “<value3>”,
-}
-
-```
-
-**RETURNS**: application/json
-Subscription location/queue details
-
-_Example Format_: 
-
-    {
-    type: “subscribe”,
-    subscribe-locator: <some-uri>,
-    subscribe-queue: <queueid2>
-    }
-
-**ERROR CODES**: 
-    200: Ok
-    500: Internal server error.
