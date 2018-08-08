@@ -24,7 +24,7 @@ Start the service by running:
 ## Installation of LS BootStrap Service
 Download and install the rpm: _**perl-perfSONAR_PS-SimpleLS-BootStrap-server**_
     
-1. `rpm -hUv http://software.internet2.edu/rpms/el6/x86_64/main/RPMS/Internet2-repo-0.5-3.noarch.rpm`
+1. `rpm -hUv http://software.internet2.edu/rpms/el7/x86_64/RPMS.main/Internet2-repo-0.7-1.noarch.rpm`
 
 1. `yum -y install perl-perfSONAR_PS-SimpleLS-BootStrap-server`
 
