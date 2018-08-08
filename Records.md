@@ -165,15 +165,6 @@ The person record may be used to register contact information of users, administ
 <tr><td> location-latitude </td><td> latitude. Value is between +90 to -90 </td></tr>
 <tr><td> location-longitude </td><td> longitude.Value is between +180 to -180 </td></tr> 
 </table>
-## Keys defined for "subscribe" Record
-
-The subscribe record is used by the Subscribe API and is available as part of the "PubSub" package. The keys defined for the "subscribe" record are as follows:
-
-<table>
-  <tr><td>**Keys**</td><td>**Explanation**</td></tr>
-  <tr><td>subscribe-queue</td><td>List of queues for  the query</td></tr>
-  <tr><td>subscribe-locator</td><td>The URI at which the queue service is running</td></tr>
-</table>
 
 ## Other defined Keys
 
