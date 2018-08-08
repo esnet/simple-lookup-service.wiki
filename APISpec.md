@@ -239,16 +239,16 @@ next: “<some-url>”
 
 ### Support for metacharacter
 
-The Query API allows the special character ** at the beginning or end of the values. 
+The Query API allows the special character `*` at the beginning or end of the values. 
 
 For example, to search for values that begin with abc for a particular key, say key1, use the following notation:
-http://`<`somehost`>`/lookup/services/?key1=abc`**`
+http://`<`somehost`>`/lookup/services/?key1=abc`*`
 
 To search for values ending with abc,(future implementation) 
 
 http://`<`somehost`>`/lookup/services/?key1=`*`abc
 
-Currently, we support only suffix matching and do not allow other substring searches. Prefix support will be added soon
+Currently, we support only suffix matching and do not allow other substring searches.
 
 ***
 
