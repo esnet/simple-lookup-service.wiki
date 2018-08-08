@@ -96,4 +96,3 @@ The following lists the interfaces are defined for the client.
   1. [RegistrationClient](RegistrationClientAPI)
   1. [RecordManager](RecordManagerAPI) (renew, delete, access service)
   1. [QueryClient](QueryClientAPI)
-  1. [Subscriber](SubscriberAPI)
