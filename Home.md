@@ -70,7 +70,7 @@ The Simple Lookup Service(sLS) node is the basic building block of sLS architect
 
 This sLS node is the source of truth. This is where clients will register/edit records. The sLS architecture will contain *one* or more nodes of this type.
 
-### sLS Cache/Aggregator
+### sLS Cache/Aggregator (Deprecated)
 This node will aggregate data from all the core/source nodes and will help in optimizing query performance. This node does not accept registrations or edits to the records.The sLS architecture may contain *zero* or more nodes of this type.
 ![sLS Architecture](https://raw.githubusercontent.com/esnet/simple-lookup-service/master/docs/images/sLS_architecture.jpg)
 
