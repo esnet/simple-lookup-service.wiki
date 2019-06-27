@@ -72,7 +72,6 @@ This sLS node is the source of truth. This is where clients will register/edit r
 
 ### sLS Cache/Aggregator (Deprecated)
 This node will aggregate data from all the core/source nodes and will help in optimizing query performance. This node does not accept registrations or edits to the records.The sLS architecture may contain *zero* or more nodes of this type.
-![sLS Architecture](https://raw.githubusercontent.com/esnet/simple-lookup-service/master/docs/images/sLS_architecture.jpg)
 
 # Clients
 The Simple Lookup Service is simple and easy to use that it can be used directly by command line clients like curl. In addition, we intend to provide client libraries in Perl, Python and Java. Developers can use these client libraries to develop web applications or use with third party software to interact with sLS. 
