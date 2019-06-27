@@ -7,7 +7,12 @@ The lookup service supports bulk renewals from version 2.3 onwards. Bulk renewal
 **Content-type:** application/json
 
 **Request Body:**
-`{“record-uris”: [list of record uris to be renewed],“ttl”: <iso duration> }`
+```
+    {
+     "record-uris": [list of record uris to be renewed],
+     "ttl": <iso duration> 
+    }
+```
 
 ## Http Response
 
