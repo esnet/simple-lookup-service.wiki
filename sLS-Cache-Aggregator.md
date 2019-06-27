@@ -1,4 +1,4 @@
-**sLS cache has been deprecated. Instead, a single LS has been deployed. **
+** sLS cache never reached GA status and has is now being deprecated. **
 
 The sLS Cache/Aggregator consists of 2 components:    
 * sLS subscriber  
