@@ -89,7 +89,6 @@ The core nodes are the source of truth in the sLS system.
 
 To configure the core node the following config files need to be edited.
   - lookupservice.yaml
-  - queueservice.yaml  
 
 For configuration details, please refer [here ](https://github.com/esnet/simple-lookup-service/wiki/Configuring-sLS-Core-Server)
 
