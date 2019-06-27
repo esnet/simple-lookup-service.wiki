@@ -1,3 +1,5 @@
+**sLS cache has been deprecated. Instead, a single LS has been deployed. **
+
 The sLS Cache/Aggregator consists of 2 components:    
 * sLS subscriber  
 * Elasticsearch storage
