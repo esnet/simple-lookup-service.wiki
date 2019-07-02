@@ -1,4 +1,5 @@
 * [sLS core server Installation](https://github.com/esnet/simple-lookup-service/wiki/LSInstallation)
-* [sLS Client (for core)](https://github.com/esnet/simple-lookup-service/wiki/Client)
-*  [sLS Core Server API Spec](https://github.com/esnet/simple-lookup-service/wiki/APISpec)
+*  [sLS Server API Spec](https://github.com/esnet/simple-lookup-service/wiki/APISpec)
+* [sLS Bulk Renewal API] https://github.com/esnet/simple-lookup-service/wiki/Bulk-Renewal-API
+* [sLS Client](https://github.com/esnet/simple-lookup-service/wiki/Client)
 * [Client examples](https://github.com/esnet/simple-lookup-service/wiki/ClientExamples)
