@@ -67,7 +67,8 @@ The Java jdk downloads can be found here: http://www.oracle.com/technetwork/java
 #### CentOS
 
 **RPM Install**  
-Download and install rpm using yum.
+Install the perfSONAR repo rpm.[Installing perfSONAR repo](http://docs.perfsonar.net/install_centos.html#step-1-configure-yum)
+Run `yum install lookup-service`
 
 **Source Install**  
 
