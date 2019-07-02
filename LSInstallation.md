@@ -67,7 +67,8 @@ The Java jdk downloads can be found here: http://www.oracle.com/technetwork/java
 #### CentOS
 
 **RPM Install**  
-Install the perfSONAR repo rpm.[Installing perfSONAR repo](http://docs.perfsonar.net/install_centos.html#step-1-configure-yum)
+Install the [perfSONAR repo rpm](http://docs.perfsonar.net/install_centos.html#step-1-configure-yum) . 
+
 Run `yum install lookup-service`
 
 **Source Install**  
@@ -80,7 +81,7 @@ After checking out the source, run the following
 To start/stop the lookup-service: [Starting/Stopping sLS](https://github.com/esnet/simple-lookup-service/wiki/Running-sLS-Core-server)  
 
 ## Configuring the Lookup Service
-The config files are found in /opt/lookup-service/etc.  
+The config files are found in /etc/lookup-service.  
 For configuration details, please refer [here ](https://github.com/esnet/simple-lookup-service/wiki/Configuring-sLS-Core-Server)
 
 ## Core node
