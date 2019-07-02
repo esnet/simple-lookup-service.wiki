@@ -10,7 +10,7 @@ We provide an rpm and source based install for CentOS. For any other flavor of l
 # System Requirements  
 The following hardware configuration is recommended:
   - Hard disk =  50G-100G
-  - Memory - 4G
+  - Memory - 10G
   - Cores - 2-4
 
 # Ports (ACLs)  
@@ -31,10 +31,10 @@ git clone git@github.com:esnet/simple-lookup-service.git
 
 ## Dependencies
 
-System Requirements: x86_64+CentOS 6 is recommended. 
+System Requirements: x86_64+CentOS 7 is recommended. 
 
 Note: 
-  1. The RPM has been tested only on CentOS 6. But, the RPM can be installed on CentOS 5 also.
+  1. The RPM has been tested only on CentOS 7.
   1. x86_64 architecture is highly recommended because of MongoDB's limitation on i686 places. MongoDB on 32 bit architecture can store only up to 2G of data. If this constraint does not affect you, then you may use 32 bit architecture also.
 
 This software requires the following:
@@ -67,12 +67,12 @@ The Java jdk downloads can be found here: http://www.oracle.com/technetwork/java
 #### CentOS
 
 **RPM Install**  
-Download [rpm](http://software.internet2.edu/rpms/el6/i386/main/RPMS/lookup-service-2.2-8.noarch.rpm) and use yum to install it. 
+Download and install rpm using yum.
 
 **Source Install**  
 
 After checking out the source, run the following
-  1. cd `<`project`>`/tags/release-2.2/
+  1. cd `<`project`>`/tags/2.3.0/
   1. mvn install -DskipTests
   1. Copy the jar file and config files to wherever you wish to install them
 
