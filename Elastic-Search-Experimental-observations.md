@@ -1,4 +1,10 @@
 # Observations
+
+## PC specs
+* 2012 Mac mini
+* 16GB memory
+* i7-2.3GHz
+
 ## Invoker
 * Has periodic rise and fall of memory usage if no process being executed on it
 * Ridge like memory usage when process is being executed
@@ -6,6 +12,7 @@
 
 ## Service Elastic Search
 * Slower than MongoDbDAO as creating a connection to the server and closing it every time rather than using a single instance
+* All tests conducting on single instance of elastic search
 
 ## Tests
 ## Insert Single Stress Test (Locust)
