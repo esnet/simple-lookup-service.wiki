@@ -244,13 +244,5 @@ http://`<`somehost`>`/lookup/services/?key1=`*`abc
 Currently, we support only prefix and suffix matching and do not allow other substring searches.
 
 ## Elasticsearch API
-Starting from v3.0, users can directly use the elasticsearch API to query the lookup-service. The API can be accessed using
-
-**URL**: <hostname>/lookup/records
-**OPERATION**: GET/POST
-
-Please note, hostname should not contain the lookup service port number (8090). Example: http://<hostname>/lookup/_search
-
-Refer to [elasticsearch documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl.html)
-
+Starting from v3.0, users can directly use the elasticsearch API to query the lookup-service. For details, refer [here](https://github.com/esnet/simple-lookup-service/wiki/Elasticsearch-API)
 
