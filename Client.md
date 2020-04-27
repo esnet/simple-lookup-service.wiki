@@ -77,7 +77,7 @@ For more details, refer to  [Records](Records) document.
   - [InterfaceRecord](InterfaceRecord)
   - [PersonRecord](PersonRecord)
 
-### QueryObjects
+### QueryObjects (to be deprecated soon)
 The QueryObjects are very similar to Records. While the Records represent the record structure in the Simple Lookup Service, the QueryObjects are used to build queries. For example, one difference between Records and QueryObjects is QueryObject has the "Operator" field. QueryObjects will have getters and setters for all the fields. For more details about QueryObjects, please refer to [QueryObjects document](QueryObjects)
 
 **QueryObjects API**
@@ -95,4 +95,4 @@ sLS client defines an interface for each of the allowed operations on the lookup
 The following lists the interfaces are defined for the client.
   1. [RegistrationClient](RegistrationClientAPI)
   1. [RecordManager](RecordManagerAPI) (renew, delete, access service)
-  1. [QueryClient](QueryClientAPI)
+  1. [QueryClient](QueryClientAPI) (to be deprecated soon)
