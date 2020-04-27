@@ -6,7 +6,7 @@ The existing Lookup Service API will continue to work with elasticsearch. Howeve
 Instructions can be found [here](https://www.elastic.co/guide/en/elasticsearch/reference/current/install-elasticsearch.html)
 
 ## Configuration
-Host: localhost (default)
+Host: localhost (default)  
 Port: 9200 (default port)
 
 elasticsearch can be accessed only by processes running on the same host. To allow clients to send search queries, we allow HTTP GET and POST methods on specific lookup-service indices using apache rules.
