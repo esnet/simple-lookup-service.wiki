@@ -186,7 +186,6 @@ Returns key/value pair that is associated with the record and the specified key.
 ***
 
 # Query
-
 The QUERY API uses GET method and all the key-value pairs are passed as parameters in the URL. This is suitable for queries that do not contain any sensitive information as parameter and also if the size of key-value pairs is not too big. This API always results in querying the back-end database for latest records. An advantage of using this method is that intermediary HTTP proxies can cache data. A potential issue that may or may not be a huge concern is that the size of URL is not well-defined (some old servers may accept only 200 bytes whereas the more practical value is 2K bytes). 
 
 **DESCRIPTION**: Queries the lookup service and returns service records that match the query.
@@ -243,4 +242,15 @@ To search for values ending with abc,
 http://`<`somehost`>`/lookup/services/?key1=`*`abc
 
 Currently, we support only prefix and suffix matching and do not allow other substring searches.
+
+## Elasticsearch API
+Starting from v3.0, users can directly use the elasticsearch API to query the lookup-service. The API can be accessed using
+
+**URL**: <hostname>/lookup/records
+**OPERATION**: GET/POST
+
+Please note, hostname should not contain the lookup service port number (8090). Example: http://<hostname>/lookup/_search
+
+Refer to [elasticsearch documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl.html)
+
 
