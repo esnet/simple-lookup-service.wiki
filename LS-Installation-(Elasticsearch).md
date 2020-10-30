@@ -23,7 +23,7 @@ The sLS requires the following ports to be open
 ### RPM
 
 The SimpleLookupService rpm is available in yum repo here: 
-will be updated
+to be updated
 
 ### Source
 
