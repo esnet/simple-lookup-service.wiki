@@ -21,7 +21,24 @@ Start the service by running:
 
 `service lookup-service start`
 
-## Installation of LS BootStrap Service with Heartbeat
+## Installation of Bootstrap file
+Create an activehosts.json file containing the following:
+```
+{
+  "hosts": [
+    {
+      "priority": 100,
+      "locator": "<sls-url>",
+      "status": "alive"
+    }
+  ]
+}
+```
+If you have multiple LS, `priority` can be used to prefer one server over the other. If you would like to balance the load, then set priority to be the same for all the sLS URLs.
+
+Make sure `activehosts.json` is accessible via web.
+
+## Alternate Installation of LS BootStrap Service with Heartbeat
 Download and install the rpm: _**perl-perfSONAR_PS-SimpleLS-BootStrap-server**_
     
 1. `rpm -hUv http://software.internet2.edu/rpms/el7/x86_64/RPMS.main/Internet2-repo-0.7-1.noarch.rpm`
@@ -39,23 +56,9 @@ _**status**_: Set it to 'unknown'
 1. Start/Restart the bootstrap service using {{{service simple_ls_bootstrap_server start|stop|restart }}}
 1. This will output an activehosts.json file. Make sure the file is accessible via web.
 
-## Alternate Bootstrap service approach
-Create an activehosts.json file containing the following:
-```
-{
-  "hosts": [
-    {
-      "priority": 100,
-      "locator": "<sls-url>",
-      "status": "alive"
-    }
-  ]
-}
-```
-If you have multiple LS, `priority` can be used to prefer one server over the other. If you would like to balance the load, then set priority to be the same for all the sLS URLs.
 
 ## 5. Configuring toolkit instances
-The bootstrap client is installed in each toolkit instance but it comes with the default bootstrap URL, which is the global LS bootstrap.
+The bootstrap client is installed in each toolkit instance. Update it to point at the bootstrap file (activehosts.json).
 
 To change the URL in the client, do the following:
   * The config file is located in /opt/SimpleLS/bootstrap/etc
@@ -65,5 +68,5 @@ To change the URL in the client, do the following:
 
 ## A word about Security
 The private sLS instance will not be globally visible but can still be accessible if the URL is available. If you want a private sLS for security reasons, there are 2 ways of achieving this:
-* you can use a private address that can be accessed only within your LAN.
+* you can use a private address that can be accessed only within your network.
 * you can secure access by using ACLs or IPTables,
