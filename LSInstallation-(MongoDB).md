@@ -1,5 +1,5 @@
 # sLS Installation Guide
-This document explains the installation of sLS Server.
+This document explains the installation of sLS Server. Works only for versions < 3.x
 
 # Introduction
 
