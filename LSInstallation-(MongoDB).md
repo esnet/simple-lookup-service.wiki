@@ -1,4 +1,5 @@
 # sLS Installation Guide
+**Deprecated.** Latest versions of sLS use elasticsearch
 This document explains the installation of sLS Server. Works only for versions < 3.x
 
 # Introduction
