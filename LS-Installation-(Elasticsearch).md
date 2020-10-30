@@ -7,9 +7,11 @@ The SimpleLookupService is used by perfSONAR to search for perfSONAR services, h
 
 We provide an rpm and source based install for CentOS. For any other flavor of linux, the installation must be done from source.
 
+Currently, a central instance of perfSONAR Lookup Service runs in Google Cloud Platform. 
+
 # System Requirements  
 The following hardware configuration is recommended:
-  - Hard disk =  50G-100G
+  - Hard disk =  50G
   - Memory - 10G
   - Cores - 2-4
 
