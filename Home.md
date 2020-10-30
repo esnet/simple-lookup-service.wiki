@@ -62,7 +62,7 @@ curl -v -H "Content-Type: application/js" -X GET http://somehost.some.domain:809
 To learn more about the API, please refer to [APISpec](APISpec)
 
 ## Backend Database
-The sLS data is represented as simple key-value pairs and the API is in JSON. Our approach was to keep the coupling between the data and the database loose and at the same time optimize performance by choosing a database that can inherently support key-value pairs and thus avoid translating data from one format to another. Since, MongoDB met the requirements, we decided to use MongoDB as the backend database for sLS.
+The sLS data is represented as simple key-value pairs and the API is in JSON. Our approach was to keep the coupling between the data and the database loose and at the same time optimize performance by choosing a database that can inherently support key-value pairs and thus avoid translating data from one format to another. We originally used MongoDB as the backend database.
 
 Starting from 3.0, lookup service uses elasticsearch for its backend.
 
