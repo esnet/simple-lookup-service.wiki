@@ -1,5 +1,6 @@
 * [Installation](https://github.com/esnet/simple-lookup-service/wiki/LS-Installation-(Elasticsearch))
 *  [API Spec](https://github.com/esnet/simple-lookup-service/wiki/APISpec)
 * [Bulk Renewal API](https://github.com/esnet/simple-lookup-service/wiki/Bulk-Renewal-API)
+* [Using Elasticsearch API](https://github.com/esnet/simple-lookup-service/wiki/Elasticsearch-API)
 * [Client](https://github.com/esnet/simple-lookup-service/wiki/Client)
 * [Client examples](https://github.com/esnet/simple-lookup-service/wiki/ClientExamples)
