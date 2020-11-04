@@ -44,9 +44,6 @@ This software requires the following:
   1. java-1.8.0-openjdk
 	
 In addition,
-
-If you are using the rpm to install, then you will need
-  1. chkconfig
 	
 If you are installing from source, then you will need
   1. maven
