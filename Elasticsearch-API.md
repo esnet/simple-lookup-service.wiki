@@ -2,10 +2,10 @@
 Starting from v3.0, users can directly use the elasticsearch API to query the lookup-service. 
 
 The API can be accessed at
-
+```
 **URL**: <hostname>/lookup/_search  
 **OPERATION**: GET/POST
-
+```
 Example: http://\<hostname\>/lookup/_search 
 
 ## NOTE
