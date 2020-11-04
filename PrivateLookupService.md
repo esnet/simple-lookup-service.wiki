@@ -10,7 +10,7 @@ Deploying a private perfSONAR LS instance involves the following steps:
 1. Configuring the toolkit instances
 
 ## Installation of sLS
-The sLS installation instructions can be found here: http://github.com/esnet/simple-lookup-service/wiki/LSInstallation
+The sLS installation instructions can be found [here](https://github.com/esnet/simple-lookup-service/wiki/LS-Installation-(Elasticsearch))
 
 ## Configuring sLS
 If you use the rpm, the config files will be installed in /etc/lookup-service
