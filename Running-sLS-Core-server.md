@@ -1,7 +1,7 @@
 # Running Lookup Service
 
-The package will be under /usr/lib/lookup-service. Config file: /etc/lookup-service/lookupservice.yaml.
-Log files can be found under: /var/log/lookup-service 
+The package will be under `/usr/lib/lookup-service`. Config file: `/etc/lookup-service/lookupservice.yaml`.
+Log files can be found under: `/var/log/lookup-service` 
 
   1. Configure the host and port options.
   1. Elastic config options are configured for the default host and port (127.0.0.1,  9200). If you have configured differently on your host, then modify the DB config options accordingly.
